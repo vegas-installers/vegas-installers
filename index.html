@@ -9,7 +9,7 @@
     .carousel { position: relative; overflow: hidden; max-width: 1200px; margin: 0 auto; border-radius: 14px; }
     .carousel-track { display: flex; transition: transform 0.5s ease; }
     .carousel-slide { min-width: 100%; user-select: none; }
-    .carousel-slide img { display:block; width:100%; height:auto; }
+    .carousel-slide img { display:block; width:100%; height:min(70vh, 600px); object-fit:contain; background:#111; }
     .carousel-dots { display:flex; justify-content:center; gap:8px; margin-top:10px; }
     .carousel-dots button { width:10px; height:10px; border-radius:50%; border:0; background:#ccc; padding:0; }
     .carousel-dots button.active { background:#333; }
@@ -40,7 +40,7 @@
           <div class="carousel-slide"><img src="images/hero2.jpg" alt="Outdoor kitchen TV installation"></div>
           <div class="carousel-slide"><img src="images/hero3.jpg" alt="Dark tile fireplace with Google TV"></div>
           <div class="carousel-slide"><img src="images/hero4.jpg" alt="Frame TV with gold trim"></div>
-          <div class="carousel-slide"><img src="images/hero5.jpg" alt="Corner mount with soundbar"></div>
+          <div class="carousel-slide"><img src="images/hero5.jpg" alt="Corner mount over a stone fireplace"></div>
           <div class="carousel-slide"><img src="images/hero6.jpg" alt="Frame TV over stone fireplace"></div>
         </div>
         <button class="carousel-btn next" aria-label="Next slide">&#10095;</button>
