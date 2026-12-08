@@ -3,4 +3,4 @@ Pages: index.html (one-page booking site), gallery.html, terms.html. Shared look
 Phone: 725-425-8324 (725-425-TECH).
 Every page carries, in fine print at the bottom: "Not a state licensed contractor."
 Booking: paste the Zenbooker embed code inside <div id="zenbooker-embed"></div> on index.html; the "call or text" fallback hides itself once the embed is there.
-Printed pieces link to vegasinstallers.com/?code=XXXX; the page shows the code, and HANG codes switch the offer to the 99-cent mount.
+Printed pieces link to vegasinstallers.com/?code=XXXX; the page shows the code. Offers and discounts are NOT shown on the site (coupon codes only).

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Vegas Installers – TV Mounting in Las Vegas</title>
-  <meta name="description" content="TV mounting done right the first time in the Las Vegas Valley: in the studs, level, at the right height, wires hidden. Any size TV mounted $99 through January 15, 2027.">
+  <meta name="description" content="TV mounting done right the first time in the Las Vegas Valley: in the studs, level, at the right height, wires hidden. Same-day when available.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
@@ -29,20 +29,13 @@
       <h1>Mount your TV. Hide the wires.</h1>
       <p class="sub">TV mounting done right the first time: in the studs, level, at the right height, wires hidden, and we clean up before we go.</p>
 
-      <div class="offer" id="offer">
-        <span class="tag">New customer special</span>
-        <span class="head" id="offer-head">Get any size TV mounted for just</span>
-        <span class="price" id="offer-price"><s>$149</s>$99</span>
-        <span id="offer-sub">No minimum, through January 15, 2027. Hide the wires from $50 more.</span>
-        <span class="code-note" id="code-note"></span>
-      </div>
-
       <div class="ctas">
         <a class="btn primary" href="#book">Book now</a>
         <a class="btn ghost" href="sms:+17254258324">Text a photo of your wall</a>
         <a class="btn ghost" href="tel:+17254258324">Call 725-425-8324</a>
       </div>
       <p class="note">Same-day when available, otherwise next day. Serving the Las Vegas Valley.</p>
+      <p class="code-note" id="code-note"></p>
     </div>
   </section>
 
@@ -76,13 +69,9 @@
         <p class="fine">TV mounting includes connecting and setting up your devices. $200 minimum for all services. Parts such as cables and mounts are additional.</p>
       </div>
       <div>
-        <div class="offer" style="margin-top:0">
-          <span class="tag">New customer special</span>
-          <span class="head">Any size TV mounted</span>
-          <span class="price"><s>$149</s>$99</span>
-          <span>No minimum, through January 15, 2027.</span>
-        </div>
-        <p class="fine" style="margin-top:12px">Must present coupon at time of purchase. One coupon per job. $200 minimum waived with this coupon. Subject to <a href="terms.html">terms of service</a> and availability. Good through January 15, 2027.</p>
+        <h3 style="color:var(--gold)">Have a coupon code?</h3>
+        <p>Codes from our mailers, door hangers and ads are honored when you book. Enter yours in the booking form, or mention it when you call or text.</p>
+        <p class="fine">Must present coupon at time of purchase. One coupon per job. Subject to <a href="terms.html">terms of service</a> and availability.</p>
         <a class="btn primary" href="#book" style="margin-top:8px">Book now</a>
       </div>
     </div>
@@ -175,18 +164,13 @@
 
   <script>
     document.getElementById('y').textContent = new Date().getFullYear();
-    // Printed pieces link here with ?code=XXXX. Door hangers (HANG1, HANG2) carry the 99-cent mount offer.
+    // Printed pieces link here with ?code=XXXX; the code is shown so the visitor can use it when booking.
     (function () {
       var code = (new URLSearchParams(location.search).get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
       try { if (code) sessionStorage.setItem('vi_code', code); else code = sessionStorage.getItem('vi_code') || ''; } catch (e) {}
       if (!code) return;
-      if (/^HANG\d$/.test(code)) {
-        document.getElementById('offer-head').textContent = 'Mount any size TV and get a free fixed or tilt mount for just';
-        document.getElementById('offer-price').textContent = '99¢';
-        document.getElementById('offer-sub').textContent = 'No minimum, through January 15, 2027.';
-      }
       var n = document.getElementById('code-note');
-      n.textContent = 'Your code: ' + code + '. Mention it when you book.';
+      n.textContent = 'Your code ' + code + ' is saved. Enter it when you book, or mention it when you call or text.';
       n.style.display = 'block';
     })();
   </script>
