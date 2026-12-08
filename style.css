@@ -110,3 +110,10 @@ footer nav a { color: var(--cream); }
 .page { padding: 40px 0 56px; }
 .page h1 { font-size: clamp(32px, 6vw, 48px); text-transform: uppercase; }
 .page li { margin-bottom: 8px; }
+
+/* reviews */
+.revs { columns: 3 300px; column-gap: 16px; margin-top: 20px; }
+.rev { break-inside: avoid; background: #fff; border-radius: 8px; padding: 18px 20px; margin: 0 0 16px; }
+.rev .stars { color: var(--gold); letter-spacing: 2px; }
+.rev blockquote { margin: 8px 0 10px; }
+.rev figcaption { font-size: 14px; color: var(--muted); }
