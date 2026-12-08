@@ -1,17 +1,6 @@
-# Vegas Installers Static Site (Ready)
-- Phone number set to: 725-425-8324 (725-425-TECH)
-- Replace placeholders in /images with your actual JPEGs using the same filenames.
-
-Hero images (homepage carousel):
-  images/hero1.jpg  - Fireplace tile mount with soundbar
-  images/hero2.jpg  - Outdoor kitchen TV installation
-  images/hero3.jpg  - Dark tile fireplace with Google TV
-  images/hero4.jpg  - Frame TV with gold trim
-  images/hero5.jpg  - Corner mount with soundbar
-  images/hero6.jpg  - Frame TV over stone fireplace
-
-Gallery images (10):
-  images/gallery1.jpg ... images/gallery10.jpg
-
-Legal line included verbatim in every page:
-  Not a Nevada State licensed contractor.
+# Vegas Installers website (static, GitHub Pages)
+Pages: index.html (one-page booking site), gallery.html, terms.html. Shared look: style.css. Photos: img/.
+Phone: 725-425-8324 (725-425-TECH).
+Every page carries, in fine print at the bottom: "Not a state licensed contractor."
+Booking: paste the Zenbooker embed code inside <div id="zenbooker-embed"></div> on index.html; the "call or text" fallback hides itself once the embed is there.
+Printed pieces link to vegasinstallers.com/?code=XXXX; the page shows the code, and HANG codes switch the offer to the 99-cent mount.
