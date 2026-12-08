@@ -40,7 +40,9 @@ section { padding: 56px 0; }
 
 /* hero */
 .hero { padding: 0; background: var(--black); color: var(--cream); }
-.hero .photo { height: clamp(280px, 40vh, 420px); background: var(--black) url(img/hero.jpg) center / contain no-repeat; }
+.hero .strip { display: flex; justify-content: center; gap: 6px; height: clamp(240px, 40vh, 400px); background: var(--black); }
+.hero .strip img { height: 100%; width: auto; }
+@media (max-width: 700px) { .hero .strip { height: auto; } .hero .strip .side { display: none; } .hero .strip img { width: 100%; height: auto; } }
 .hero .copy { padding: 24px 16px 40px; }
 .hero h1 { font-size: clamp(34px, 6vw, 56px); text-transform: uppercase; color: var(--gold); }
 .hero .sub { font-size: clamp(17px, 2.4vw, 21px); max-width: 760px; margin: 0 0 20px; }
