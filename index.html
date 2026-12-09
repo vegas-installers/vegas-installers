@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Vegas Installers – TV Mounting in Las Vegas</title>
-  <meta name="description" content="TV mounting done right the first time in the Las Vegas Valley: in the studs, level, at the right height, wires hidden. Same-day when available.">
+  <meta name="description" content="Mount your TV. Hide the wires. Without breaking a sweat. TV mounting done right the first time across the Las Vegas Valley: in the studs, level, wires hidden.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=8">
   <script src="analytics.js?v=3" defer></script>
 </head>
 <body>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="#"><img src="img/logo.jpg" alt="Vegas Installers logo"><span>Vegas Installers</span></a>
+      <a class="brand" href="#"><img src="img/logo-shield.png" alt="Vegas Installers logo"><span>Vegas Installers</span></a>
       <nav>
         <a class="plain" href="#prices">Prices</a>
         <a class="plain" href="gallery.html">Our work</a>
@@ -45,8 +45,8 @@
       <button class="garrow next" type="button" aria-label="Next photo">&#8250;</button>
     </div>
     <div class="wrap copy">
-      <h1>Mount your TV. Hide the wires.</h1>
-      <p class="sub">TV mounting done right the first time: in the studs, level, at the right height, wires hidden, and we clean up before we go.</p>
+      <h1>Mount your TV. Hide the wires.<span class="tagline">Without breaking a sweat.</span></h1>
+      <p class="sub">Go ahead and make your life a whole lot more comfortable. TV mounting done right the first time: in the studs, level, at the right height, wires hidden, and we clean up before we go.</p>
 
       <div class="ctas">
         <a class="btn primary" href="#book">Book now</a>
@@ -61,9 +61,9 @@
 
   <section>
     <div class="wrap">
-      <span class="kicker">Every install</span>
-      <h2>Done right the first time</h2>
-      <p style="max-width:760px">Crooked TVs, mounts that miss the studs, extra holes, cables hanging, marks on the wall. We're often called to fix someone else's install. Ours goes in right the first time, and every job gets the same checklist.</p>
+      <span class="kicker">Every install, done right the first time</span>
+      <h2>Let us do the heavy lifting</h2>
+      <p style="max-width:780px">Let's face it. Buying a new TV and having it installed can turn out to be a pretty mean task. Our straightforward options and expert technicians make life much easier. We founded Vegas Installers with exactly this in mind: we turn your living room into the theater-like experience you've been dreaming of. We're the perfect blend of quality and value, and every job gets the same checklist.</p>
       <div class="checks">
         <div><i>✓</i><b>Level and centered</b>Checked before we drill and again once the TV is up.</div>
         <div><i>✓</i><b>Securely attached to studs</b>Anchored into the framing, not just the drywall.</div>
@@ -189,7 +189,7 @@
 
   <footer>
     <div class="wrap">
-      <a class="brand" href="#"><img src="img/logo.jpg" alt=""><span>Vegas Installers</span></a>
+      <a class="brand" href="#"><img src="img/logo-shield.png" alt=""><span>Vegas Installers</span></a>
       <div>TV mounting · Wire concealment · Home theater · Soundbars<br>Serving the Las Vegas Valley · Call or text <a href="tel:+17254258324">725-425-8324</a></div>
       <nav>
         <a href="#prices">Prices</a>
@@ -205,6 +205,20 @@
     </div>
   </footer>
 
+
+  <div class="bookfab" id="bookfab">
+    <div class="bookpanel" id="bookpanel" role="dialog" aria-label="Book now" hidden>
+      <div class="bp-head"><b>Book now</b><button type="button" class="bp-close" aria-label="Close">&times;</button></div>
+      <div id="zb-widget"><!-- ZENBOOKER BOOKING WIDGET: paste its embed code here --></div>
+      <div class="bp-fallback">
+        <p>Online booking opens soon. Text a photo of your wall or call, and we'll set a time with you.</p>
+        <a class="btn primary" href="sms:+17254258324">Text 725-425-8324</a>
+        <a class="btn ghost" href="tel:+17254258324">Call</a>
+      </div>
+    </div>
+    <button type="button" class="fab" aria-controls="bookpanel" aria-expanded="false">Book now</button>
+  </div>
+
   <nav class="bar" aria-label="Contact">
     <a href="tel:+17254258324">Call</a>
     <a href="sms:+17254258324">Text</a>
@@ -213,6 +227,15 @@
 
   <script>
     document.getElementById('y').textContent = new Date().getFullYear();
+    // Bottom-right Book now widget: opens the booking panel (Zenbooker's widget will live in #zb-widget).
+    (function () {
+      var f = document.getElementById('bookfab'); if (!f) return;
+      var p = document.getElementById('bookpanel'), b = f.querySelector('.fab');
+      function set(open) { p.hidden = !open; b.setAttribute('aria-expanded', open); f.classList.toggle('open', open); }
+      b.addEventListener('click', function () { set(p.hidden); });
+      f.querySelector('.bp-close').addEventListener('click', function () { set(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+    })();
     // Sections ease in as they scroll into view; the header gains a shadow once the page scrolls.
     (function () {
       var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -44,7 +44,10 @@ section { padding: 56px 0; }
 .hero .strip .slot { position: relative; overflow: hidden; }
 .hero .strip .slot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block; opacity: 0; transition: opacity .25s ease-in-out; }
 .hero .strip .slot img.on { opacity: 1; }
-.hero .strip .side img { filter: url(#duotone); }
+.hero .strip .side img { filter: brightness(.85) contrast(1.18); }
+.hero .strip .side::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; mix-blend-mode: color; }
+.hero .strip .left::after { background: linear-gradient(to right, rgba(140,104,44,.92) 0%, rgba(140,104,44,.72) 100%); }
+.hero .strip .right::after { background: linear-gradient(to left, rgba(140,104,44,.92) 0%, rgba(140,104,44,.72) 100%); }
 .hero .strip .side { cursor: pointer; }
 .hero .strip .side img.on { opacity: .92; }
 .hero .strip .side:hover img.on { opacity: 1; }
@@ -158,3 +161,19 @@ section:not(.dark):not(.blue) .kicker { color: #9a7420; }
 .btn { transition: transform .15s, background .2s, color .2s; }
 .btn:hover { transform: translateY(-1px); }
 .btn.ghost:hover { background: var(--gold); color: var(--black); }
+
+.hero h1 .tagline { display: block; font-size: .5em; letter-spacing: .04em; color: var(--cream); font-style: italic; text-transform: none; margin-top: 8px; font-family: var(--body); font-weight: 600; }
+.brand img { width: auto; height: 50px; border-radius: 0; }
+footer .brand img { height: 56px; }
+/* bottom-right Book now widget (desktop; phones use the bottom bar) */
+.bookfab { position: fixed; right: 22px; bottom: 22px; z-index: 40; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.fab { background: var(--gold); color: var(--black); border: none; border-radius: 999px; padding: 15px 26px; font-weight: 700; font-size: 17px; cursor: pointer; box-shadow: 0 12px 28px -10px rgba(0,0,0,.6); transition: transform .15s; }
+.fab:hover { transform: translateY(-2px); }
+.bookpanel { width: 360px; background: #fff; color: var(--ink); border-radius: 12px; box-shadow: 0 24px 60px -20px rgba(0,0,0,.6); overflow: hidden; }
+.bp-head { display: flex; justify-content: space-between; align-items: center; background: var(--black); color: var(--cream); padding: 12px 16px; font-family: var(--display); font-size: 20px; text-transform: uppercase; letter-spacing: .04em; }
+.bp-close { background: none; border: none; color: var(--cream); font-size: 28px; cursor: pointer; line-height: 1; }
+#zb-widget:empty + .bp-fallback { display: block; }
+.bp-fallback { display: none; padding: 16px; }
+.bp-fallback .btn { margin: 6px 6px 0 0; }
+.bp-fallback .btn.ghost { color: var(--ink); border-color: var(--ink); }
+@media (max-width: 820px) { .bookfab { display: none; } }
