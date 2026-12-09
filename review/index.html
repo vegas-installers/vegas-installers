@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Leave a Review – Vegas Installers</title>
+  <meta name="description" content="Leave Vegas Installers a review on Google, Facebook or Thumbtack.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=11">
+  <script src="../analytics.js?v=3" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><img src="../img/logo-shield.png" alt="Vegas Installers logo"><span>Vegas Installers</span></a>
+      <nav>
+        <a class="plain" href="../index.html#prices">Prices</a>
+        <a class="plain" href="../gallery.html">Our work</a>
+        <a class="plain" href="../reviews.html">Reviews</a>
+        <a class="plain" href="../index.html#faq">FAQ</a>
+        <a class="plain" href="tel:+17254258324">725-425-8324</a>
+        <a class="btn primary small" href="../index.html#book">Book now</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page review-page"><div class="wrap" style="max-width:720px">
+    <span class="kicker">Thank you</span>
+    <h1>How did we do?</h1>
+    <p class="lead">Thank you for choosing Vegas Installers. Reviews help your neighbors find a TV installer they can trust. Leave one on whichever sites you're comfortable with; each takes about a minute.</p>
+    <div class="rv-buttons">
+      <a class="rv google" id="rv-google" href="#" data-pending="true"><b>Google</b><span>Reviews on Google Search and Maps</span></a>
+      <a class="rv facebook" href="https://www.facebook.com/profile.php?id=61597261565164&amp;sk=reviews"><b>Facebook</b><span>Recommend us on our Facebook page</span></a>
+      <a class="rv thumbtack" href="https://www.thumbtack.com/nv/north-las-vegas/tv-wall-mount-install/vegas-installers/service/556863307827077122"><b>Thumbtack</b><span>Review us on Thumbtack</span></a>
+    </div>
+    <p class="small">Something we could have done better? Call or text <a href="tel:+17254258324">725-425-8324</a> or email <a href="mailto:hello@vegasinstallers.com">hello@vegasinstallers.com</a>. We read every message.</p>
+    <p class="fine">Not a state licensed contractor.</p>
+  </div></main>
+  <script>
+    // Google's review link exists once the Business Profile is verified; until then that button says so.
+    (function () {
+      var g = document.getElementById('rv-google');
+      if (g && g.dataset.pending === 'true') { g.classList.add('soon'); g.querySelector('span').textContent = 'Coming soon'; g.removeAttribute('href'); }
+    })();
+  </script>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="../index.html"><img src="../img/logo-shield.png" alt=""><span>Vegas Installers</span></a>
+      <div>TV mounting · Wire concealment · Home theater · Soundbars<br>Serving the Las Vegas Valley · Call or text <a href="tel:+17254258324">725-425-8324</a></div>
+      <nav>
+        <a href="../index.html#prices">Prices</a>
+        <a href="../gallery.html">Our work</a>
+        <a href="../reviews.html">Reviews</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../index.html#book">Book</a>
+        <a href="../terms.html">Terms of service</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="https://forms.gle/3xmcSxx4C8gq839q8">Join our team</a>
+      </nav>
+      <div class="license">© <span id="y">2026</span> Vegas Installers. Not a state licensed contractor.</div>
+    </div>
+  </footer>
+
+  <nav class="bar" aria-label="Contact">
+    <a href="tel:+17254258324">Call</a>
+    <a href="sms:+17254258324">Text</a>
+    <a class="book" href="../index.html#book">Book</a>
+  </nav>
+
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
