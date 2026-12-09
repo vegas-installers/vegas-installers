@@ -3,156 +3,301 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Vegas Installers – TV Mounting & Smart Home</title>
-  <link rel="stylesheet" href="style.css">
-  <style>
-    .carousel { position: relative; overflow: hidden; max-width: 1200px; margin: 0 auto; border-radius: 14px; }
-    .carousel-track { display: flex; transition: transform 0.5s ease; }
-    .carousel-slide { min-width: 100%; user-select: none; }
-    .carousel-slide img { display:block; width:100%; height:min(70vh, 600px); object-fit:contain; background:#111; }
-    .carousel-dots { display:flex; justify-content:center; gap:8px; margin-top:10px; }
-    .carousel-dots button { width:10px; height:10px; border-radius:50%; border:0; background:#ccc; padding:0; }
-    .carousel-dots button.active { background:#333; }
-    .carousel-btn { position:absolute; top:50%; transform:translateY(-50%); background:rgba(0,0,0,0.4); color:#fff; border:0; width:38px; height:38px; border-radius:50%; cursor:pointer; }
-    .carousel-btn.prev { left:10px; }
-    .carousel-btn.next { right:10px; }
-    @media (hover:none) { .carousel-btn { display:none; } }
-  </style>
+  <title>Vegas Installers – TV Mounting in Las Vegas</title>
+  <meta name="description" content="Mount your TV. Hide the wires. Without breaking a sweat. TV mounting done right the first time across the Las Vegas Valley: in the studs, level, wires hidden.">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/touch-icon.png">
+  <link rel="canonical" href="https://vegasinstallers.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vegas Installers">
+  <meta property="og:title" content="Vegas Installers – TV Mounting in Las Vegas">
+  <meta property="og:description" content="Mount your TV. Hide the wires. Without breaking a sweat. TV mounting done right the first time across the Las Vegas Valley: in the studs, level, wires hidden.">
+  <meta property="og:url" content="https://vegasinstallers.com/">
+  <meta property="og:image" content="https://vegasinstallers.com/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Vegas Installers", "url": "https://vegasinstallers.com/", "telephone": "+1-725-425-8324", "email": "hello@vegasinstallers.com", "image": "https://vegasinstallers.com/img/share.jpg", "logo": "https://vegasinstallers.com/img/logo-shield.png", "description": "TV mounting, wire concealment, soundbars and home theater installation across the Las Vegas Valley.", "priceRange": "$$", "areaServed": [{"@type": "City", "name": "North Las Vegas"}, {"@type": "City", "name": "Las Vegas"}, {"@type": "City", "name": "Henderson"}, {"@type": "City", "name": "Paradise"}, {"@type": "City", "name": "Spring Valley"}, {"@type": "City", "name": "Enterprise"}, {"@type": "City", "name": "Summerlin"}, {"@type": "City", "name": "Sunrise Manor"}, {"@type": "City", "name": "Whitney"}, {"@type": "City", "name": "Winchester"}], "founder": {"@type": "Person", "name": "Spencer Tomosvary"}, "sameAs": ["https://www.facebook.com/profile.php?id=61597261565164", "https://www.thumbtack.com/nv/north-las-vegas/tv-wall-mount-install/vegas-installers/service/556863307827077122"]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=18">
+  <script src="work-data.js?v=5"></script>
+  <script src="portfolio.js?v=3" defer></script>
+  <script src="analytics.js?v=5" defer></script>
 </head>
 <body>
-  <header class="hero">
-    <h1>Las Vegas TV Mounting & Smart Home Installation</h1>
-    <p>Same-day or next-day service • Flat-rate pricing • Local technicians</p>
-    <nav class="cta">
-      <a class="btn" href="tel:7254258324">Call 725-425-8324</a>
-      <a class="btn outline" href="#book">Book Online</a>
-      <a class="btn link" href="gallery.html">Gallery</a>
-    </nav>
-    <p style="margin-top:8px;">Call or text: <strong>725-425-8324 (725-425-TECH)</strong></p>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#"><img src="img/logo-shield.png" alt="Vegas Installers logo"><span>Vegas Installers</span></a>
+      <nav>
+        <a class="plain" href="#prices">Prices</a>
+        <a class="plain" href="gallery.html">Our work</a>
+        <a class="plain" href="reviews.html">Reviews</a>
+        <a class="plain" href="#faq">FAQ</a>
+        <a class="plain" href="tel:+17254258324">725-425-8324</a>
+        <a class="btn primary small" href="#book">Book now</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section id="showcase">
-      <div class="carousel" id="heroCarousel" aria-label="Featured installs">
-        <button class="carousel-btn prev" aria-label="Previous slide">&#10094;</button>
-        <div class="carousel-track">
-          <div class="carousel-slide"><img src="images/hero1.jpg" alt="Fireplace tile mount with soundbar"></div>
-          <div class="carousel-slide"><img src="images/hero2.jpg" alt="Outdoor kitchen TV installation"></div>
-          <div class="carousel-slide"><img src="images/hero3.jpg" alt="Dark gray tile fireplace with Google TV"></div>
-          <div class="carousel-slide"><img src="images/hero4.jpg" alt="Frame TV with gold trim"></div>
-          <div class="carousel-slide"><img src="images/hero5.jpg" alt="Corner mount over a stone fireplace"></div>
-          <div class="carousel-slide"><img src="images/hero6.jpg" alt="Frame TV over stone fireplace"></div>
-        </div>
-        <button class="carousel-btn next" aria-label="Next slide">&#10095;</button>
+  <section class="hero">
+    <div class="strip" id="gallery" aria-roledescription="carousel" aria-label="Recent installs">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <filter id="duotone" color-interpolation-filters="sRGB">
+          <feColorMatrix type="saturate" values="0"/>
+          <feComponentTransfer>
+            <feFuncR type="table" tableValues="0.055 0.82 0.93"/>
+            <feFuncG type="table" tableValues="0.043 0.63 0.90"/>
+            <feFuncB type="table" tableValues="0.043 0.235 0.82"/>
+          </feComponentTransfer>
+        </filter>
+      </svg>
+      <button class="garrow prev" type="button" aria-label="Previous photo">&#8249;</button>
+      <div class="slot side left"><img class="on" alt="" src="img/work6.jpg"><img alt=""></div>
+      <div class="slot mid"><img class="on" alt="" src="img/gal-reef-sq.jpg"><img alt=""><video class="live" src="img/reef-loop.mp4?v=4" poster="img/gal-reef-sq.jpg" autoplay muted loop playsinline preload="auto" aria-label="Reef video playing on a mounted TV"></video></div>
+      <div class="slot side right"><img class="on" alt="" src="img/work3.jpg"><img alt=""></div>
+      <button class="garrow next" type="button" aria-label="Next photo">&#8250;</button>
+    </div>
+    <div class="wrap copy">
+      <h1>Mount your TV. Hide the wires.<span class="tagline">Leave the heavy lifting to us, without breaking a sweat.</span></h1>
+      <p class="sub">Go ahead and make your life a whole lot more comfortable. TV mounting done right the first time: in the studs, level, at the right height, wires hidden, and we clean up before we go.</p>
+
+      <div class="ctas">
+        <a class="btn primary" id="hero-cta" href="#book">Check pricing &amp; availability</a>
       </div>
-      <div class="carousel-dots" id="heroDots" aria-hidden="true"></div>
-    </section>
+      <p class="trustline"><span class="stars">★★★★★</span> 5.0 from 170+ reviews <i>·</i> Guaranteed workmanship <i>·</i> Call for same&#8209;day appointments</p>
+      <p class="note">Serving the Las Vegas Valley.</p>
+      <p class="code-note" id="code-note"></p>
+    </div>
+  </section>
 
-    <section id="services">
-      <h2>Services</h2>
-      <ul>
-        <li>TV Mounting (hidden cables available)</li>
-        <li>Smart cameras, doorbells, thermostats, lighting</li>
-        <li>Wi‑Fi & Network optimization</li>
-        <li>Soundbars & Surround sound</li>
-      </ul>
-    </section>
+  <section>
+    <div class="wrap">
+      <span class="kicker">Every install, done right the first time</span>
+      <h2>Let us do the heavy lifting</h2>
+      <p style="max-width:780px">When you want your TV installed to a high standard, at the perfect height and in exactly the right spot, you don't trust it to just anybody. With thousands of completed jobs behind us, you know every little detail will be taken care of. We use the best materials, we work quickly and cleanly, and we make the whole thing easy and convenient.</p>
+      <div class="checks">
+        <div><i>✓</i><b>Level and centered</b>Checked before we drill and again once the TV is up.</div>
+        <div><i>✓</i><b>Securely attached to studs</b>Anchored into the framing, not just the drywall.</div>
+        <div><i>✓</i><b>Devices connected and programmed</b>Cable box, streaming, soundbar and remote, ready to use.</div>
+        <div><i>✓</i><b>Wires hidden</b>Low profile outside the wall, or in the wall with a real outlet.</div>
+        <div><i>✓</i><b>Top-quality mounts available</b>Fixed, tilt, full motion and ultra slim full motion, on the truck.</div>
+      </div>
+    </div>
+  </section>
 
-    <section id="faq">
-      <h2>FAQ</h2>
-      <details><summary>How much does TV mounting cost?</summary>
-        <p>Standard flat-panel TV mounting starts at $XXX. Final price depends on TV size, wall type, and cable concealment.</p>
-      </details>
-      <details><summary>Can you hide my cables?</summary>
-        <p>Yes—either in-wall concealment or paintable surface raceways.</p>
-      </details>
-      <details><summary>Do I need to buy my own mount?</summary>
-        <p>Use yours or we can provide fixed, tilt, or full-motion mounts.</p>
-      </details>
-      <details><summary>How soon can you install?</summary>
-        <p>Often same-day or next-day. Call or text to check at 725-425-8324.</p>
-      </details>
-      <p><strong>Not a Nevada State licensed contractor.</strong></p>
-    </section>
-  </main>
+  <section class="dark" id="prices">
+    <div class="wrap cols">
+      <div>
+        <h2>Prices</h2>
+        <table class="menu">
+          <tr><td>TV mounting, 60" and under</td><td>$100</td></tr>
+          <tr><td>TV mounting, over 60"</td><td>$150</td></tr>
+          <tr><td>Wire concealment, outside the wall (low profile)</td><td>from $50</td></tr>
+          <tr><td>In-wall concealment, real outlet behind the TV</td><td>from $150</td></tr>
+          <tr><td>Concrete, brick, tile or stone</td><td>+$75</td></tr>
+          <tr><td>Soundbar mounted</td><td>$50</td></tr>
+        </table>
+        <h3 class="subhead">TV mounting brackets</h3>
+        <table class="menu matrix">
+          <tr><th></th><th>60" and under</th><th>Over 60"</th></tr>
+          <tr><td>Fixed or tilt</td><td>$50</td><td>$75</td></tr>
+          <tr><td>Full motion</td><td>$75</td><td>$100</td></tr>
+          <tr><td>Ultra slim full motion</td><td colspan="2">$125</td></tr>
+        </table>
+        <p class="fine">TV mounting includes connecting and setting up your devices. $200 minimum for all services. Parts such as cables and mounts are additional.</p>
+      </div>
+      <div>
+        <h3 style="color:var(--gold)">Have a coupon code?</h3>
+        <p>Codes from our mailers, door hangers and ads are honored when you book. Add yours in the comments box when you book, or mention it when you call or text.</p>
+        <p class="fine">Must present coupon at time of purchase. One coupon per job. Subject to <a href="terms.html">terms of service</a> and availability.</p>
+        <a class="btn primary" href="#book" style="margin-top:8px">Book now</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Recent work</h2>
+      <div id="portfolio" data-limit="9">
+        <div class="pf-filters">
+          <label>Wires<select name="wires"><option value="none" selected>No wires showing</option><option value="cover">Slim cover on the wall</option><option value="all">Show all</option></select></label>
+          <label>Where<select name="where"><option value="all">Anywhere</option><option value="fireplace">Over a fireplace</option><option value="living">Living room &amp; bedroom</option><option value="outdoor">Outdoors</option></select></label>
+          <label>TV<select name="tv"><option value="all">Any TV</option><option value="frame">Frame TVs</option></select></label>
+          <label>Wall<select name="wall"><option value="all">Any wall</option><option value="drywall">Drywall</option><option value="stone">Stone, brick &amp; tile</option></select></label>
+        </div>
+        <div class="pf-grid"></div>
+        <button type="button" class="btn ghost pf-more" hidden>Show more of our work</button>
+      </div>
+      <p class="pf-link"><a href="gallery.html">See all our work</a></p>
+    </div>
+  </section>
+
+  <section class="blue">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="steps" style="color:var(--ink)">
+        <div><h3>Answer a few quick questions</h3>Tell us about your TV and where you want it. It takes about a minute.</div>
+        <div><h3>Pick a time</h3>Choose the time that suits you and confirm your appointment. Same-day when available, otherwise next day.</div>
+        <div><h3>We show up and do the work</h3>We mount your TV, hide the wires, set up your devices, show you how it all works, and leave the place cleaner than we found it.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="founder-sec">
+    <div class="wrap founder">
+      <img class="headshot" src="img/spencer.jpg" alt="Spencer Tomosvary, founder">
+      <div>
+        <span class="kicker">Founder's record · Tech Sonoma, California</span>
+        <h2>Who's coming to your home</h2>
+        <p>Vegas Installers was founded by Spencer Tomosvary: 20+ years in low voltage and about 3,500 jobs at his previous company, Tech Sonoma, with 170+ five-star reviews across Thumbtack, Yelp and Google.</p>
+        <div class="stats">
+          <div><b>170+</b><span>five-star reviews</span></div>
+          <div><b>5.0</b><span>average rating</span></div>
+          <div><b>3,500</b><span>jobs completed</span></div>
+          <div><b>20+</b><span>years in the trade</span></div>
+        </div>
+        <h3 class="team-h">Our team</h3>
+        <p>Spencer is CompTIA A+ certified, and every technician who comes to your home is background-checked, trained on his checklist and works under him. Same standard on every job: level, in the studs, wires hidden, devices set up, and the room left cleaner than we found it.</p>
+        <p><a href="reviews.html">Read the reviews</a> · Make your life easier: leave the heavy lifting to us.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark area">
+    <div class="wrap area-grid">
+      <div>
+        <span class="kicker">Service area</span>
+        <h2>Serving the Las Vegas Valley</h2>
+        <ul class="towns"><li>North Las Vegas</li><li>Las Vegas</li><li>Henderson</li><li>Paradise</li><li>Spring Valley</li><li>Enterprise</li><li>Summerlin</li><li>Sunrise Manor</li><li>Whitney</li><li>Winchester</li></ul>
+      </div>
+      <svg class="valley-map" viewBox="0 0 234 240" width="234" height="240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g fill="#ded6c1" fill-opacity=".22" stroke="#ded6c1" stroke-opacity=".17" stroke-width="2.5" stroke-linejoin="round"><path d="M93.5,258.3 L111.7,258.4 L111.9,255.5 L115.9,254.4 L116.1,250.3 L119.8,246.1 L135.6,247.4 L139.5,246.4 L139.5,242.4 L146.4,244.5 L150.2,244.0 L152.5,240.8 L154.5,241.3 L152.1,239.2 L153.6,237.8 L150.0,236.0 L155.3,233.8 L153.3,226.1 L157.3,225.7 L157.2,219.0 L155.2,218.5 L156.7,215.9 L151.7,209.8 L167.7,209.9 L167.7,201.9 L191.9,202.0 L191.9,214.2 L196.8,214.2 L196.8,224.4 L192.8,224.4 L192.8,230.6 L189.9,234.6 L199.8,234.5 L199.8,238.6 L203.8,238.7 L203.8,242.7 L226.9,242.6 L225.9,238.5 L223.9,238.5 L223.9,230.5 L229.4,230.5 L228.9,210.9 L232.0,210.9 L232.0,201.9 L228.0,201.9 L228.0,185.7 L230.0,185.7 L230.1,181.7 L228.0,181.7 L228.0,177.6 L224.0,177.6 L224.0,161.0 L232.5,161.0 L232.7,144.6 L230.7,144.6 L231.6,130.8 L228.9,130.3 L229.0,128.2 L216.6,128.2 L216.4,155.9 L214.4,155.9 L213.2,152.8 L210.2,152.9 L210.3,150.8 L212.3,150.8 L212.4,148.7 L210.4,148.7 L204.2,150.9 L204.1,152.9 L184.1,153.3 L184.1,155.3 L180.1,155.8 L178.2,159.3 L176.3,159.3 L176.3,157.3 L172.5,157.2 L172.4,154.2 L168.6,153.0 L160.4,153.2 L160.4,157.4 L152.2,157.3 L152.2,159.9 L150.1,160.2 L148.0,165.2 L144.0,167.1 L144.1,171.1 L136.0,173.3 L136.0,176.3 L138.0,177.3 L136.0,178.4 L135.9,182.5 L138.0,182.5 L137.9,185.5 L144.0,185.4 L143.9,189.5 L135.8,189.5 L135.7,199.0 L132.6,201.7 L127.6,201.4 L127.6,206.1 L123.8,209.5 L123.6,204.4 L119.5,204.9 L120.5,206.2 L119.5,206.4 L119.6,213.5 L115.5,215.1 L114.6,218.2 L111.4,217.7 L111.4,220.2 L109.6,221.4 L111.6,222.7 L108.9,222.9 L108.8,227.6 L110.6,226.5 L109.5,229.7 L110.5,231.2 L108.3,231.1 L109.1,229.7 L107.5,228.9 L106.4,233.6 L108.4,234.1 L105.0,236.1 L105.6,238.8 L107.6,238.8 L103.7,240.3 L104.7,242.3 L102.8,242.3 L101.9,246.3 L100.2,246.3 L93.5,258.3Z M124.1,222.3 L124.3,221.8 L124.3,222.3 L124.1,222.3Z M118.1,223.6 L118.3,223.1 L118.3,223.6 L118.1,223.6Z M125.6,225.5 L125.6,225.3 L126.1,225.3 L125.6,225.5Z M118.6,224.1 L118.9,224.1 L118.9,224.7 L118.6,224.1Z M126.1,224.8 L126.1,224.3 L126.6,224.4 L126.1,224.8Z M114.8,219.2 L115.3,219.2 L115.3,219.8 L114.8,219.2Z M118.6,223.1 L119.1,223.1 L119.1,223.6 L118.6,223.1Z M115.1,228.4 L115.1,227.9 L115.6,227.9 L115.1,228.4Z M186.1,159.5 L187.1,159.3 L187.0,159.9 L186.1,159.5Z M108.7,241.4 L109.7,241.4 L109.7,241.9 L108.7,241.4Z M115.6,222.8 L116.6,223.3 L115.6,223.3 L115.6,222.8Z M107.4,235.6 L108.5,236.3 L107.4,236.2 L107.4,235.6Z M118.6,218.5 L119.5,217.6 L119.6,218.5 L118.6,218.5Z M109.5,235.8 L110.5,236.9 L109.5,236.8 L109.5,235.8Z M109.4,233.7 L111.5,232.8 L111.5,233.9 L109.4,233.7Z M184.0,161.2 L184.1,159.3 L185.5,159.3 L185.5,161.3 L184.0,161.2Z M182.4,169.4 L185.5,171.2 L184.2,171.2 L182.4,169.4Z M109.6,224.5 L111.6,222.9 L113.6,226.4 L109.6,226.0 L111.6,225.0 L109.6,224.5Z M180.7,175.8 L182.9,171.2 L189.0,172.1 L194.1,175.8 L194.6,178.4 L190.2,179.2 L190.5,180.9 L188.7,179.6 L186.7,181.6 L186.5,180.3 L183.9,181.0 L183.7,179.3 L180.8,179.4 L180.7,175.8Z "/><path d="M6.4,95.5 L6.4,107.9 L18.3,114.2 L25.6,114.2 L28.3,112.2 L47.0,112.2 L47.2,128.5 L63.6,128.6 L63.5,120.5 L94.6,120.2 L97.2,120.2 L97.2,122.3 L95.5,122.3 L95.5,125.6 L99.4,124.3 L99.5,126.4 L103.5,126.3 L103.5,128.3 L107.6,128.5 L109.1,124.4 L111.2,124.4 L111.2,126.5 L114.4,120.5 L143.3,120.4 L142.0,118.2 L144.4,120.3 L136.7,112.2 L138.0,110.1 L139.0,110.1 L139.0,112.2 L140.7,112.2 L140.7,114.1 L141.5,112.2 L161.2,112.1 L161.2,95.6 L134.9,95.7 L134.9,97.8 L133.0,97.8 L132.9,95.8 L124.9,95.8 L124.9,91.7 L120.8,91.7 L120.9,87.6 L114.8,87.6 L114.7,91.7 L106.7,91.8 L105.7,93.0 L102.5,91.8 L93.7,79.8 L95.8,79.6 L96.0,13.8 L71.7,13.5 L71.9,-10.8 L32.3,-12.1 L30.2,-15.2 L27.2,-16.2 L27.2,-17.8 L16.9,-23.2 L6.2,-23.0 L23.0,-5.8 L23.0,-3.1 L47.6,-3.5 L47.4,13.3 L32.0,13.3 L30.9,21.7 L33.0,17.5 L32.9,21.7 L39.0,21.8 L38.9,28.9 L34.8,29.0 L34.9,36.1 L33.9,36.1 L35.0,40.2 L32.9,44.2 L30.9,44.2 L30.8,54.4 L28.8,54.4 L26.8,60.5 L24.8,60.5 L24.8,62.5 L22.8,63.5 L26.8,63.6 L35.0,58.5 L47.3,59.5 L37.0,59.6 L32.9,60.6 L32.9,62.7 L27.8,63.6 L30.8,65.7 L37.8,66.9 L38.7,79.0 L22.3,79.1 L22.3,83.3 L10.1,83.4 L10.2,91.5 L6.3,91.5 L6.4,95.5Z M105.5,93.7 L105.6,93.7 L105.6,94.0 L105.5,93.7Z M112.1,95.2 L112.3,95.0 L112.3,95.2 L112.1,95.2Z M51.1,42.1 L51.1,41.7 L51.2,41.7 L51.1,42.1Z M96.0,93.4 L96.0,93.2 L96.4,93.2 L96.0,93.4Z M92.0,95.6 L92.4,95.5 L92.2,95.9 L92.0,95.6Z M83.6,81.2 L83.9,80.9 L83.9,81.2 L83.6,81.2Z M87.5,81.8 L87.8,82.3 L87.6,82.3 L87.5,81.8Z M71.8,71.1 L72.3,71.1 L72.3,71.3 L71.8,71.1Z M86.9,53.1 L87.2,52.6 L87.2,53.1 L86.9,53.1Z M112.3,95.2 L112.3,95.0 L112.8,95.0 L112.3,95.2Z M65.3,28.4 L65.3,27.9 L65.5,27.9 L65.3,28.4Z M81.8,53.1 L82.0,52.5 L82.0,53.1 L81.8,53.1Z M70.8,75.0 L71.1,75.5 L70.8,75.5 L70.8,75.0Z M73.7,67.2 L74.0,66.7 L74.0,67.2 L73.7,67.2Z M93.1,116.5 L93.5,116.2 L93.6,116.7 L93.1,116.5Z M91.8,95.3 L91.8,94.7 L92.4,94.8 L91.8,95.3Z M93.3,86.0 L94.1,85.7 L94.1,86.0 L93.3,86.0Z M93.7,95.9 L94.1,95.3 L94.1,95.9 L93.7,95.9Z M41.6,19.6 L42.1,19.0 L42.1,19.6 L41.6,19.6Z M78.0,50.4 L78.3,50.3 L78.3,51.3 L78.0,50.4Z M69.9,27.7 L70.7,28.2 L69.9,28.2 L69.9,27.7Z M43.2,19.6 L43.7,18.9 L43.7,19.6 L43.2,19.6Z M104.0,93.8 L104.8,93.7 L104.6,94.6 L104.0,93.8Z M44.8,19.5 L45.2,18.8 L45.2,19.5 L44.8,19.5Z M46.8,18.8 L47.4,18.4 L47.2,19.5 L46.8,18.8Z M44.8,44.0 L45.2,43.3 L45.2,44.1 L44.8,44.0Z M41.2,48.3 L41.6,48.3 L41.6,49.3 L41.2,48.3Z M41.2,51.3 L41.6,50.3 L41.6,51.3 L41.2,51.3Z M75.1,66.7 L75.1,66.0 L76.1,66.0 L75.1,66.7Z M40.8,78.5 L41.8,78.5 L41.8,79.0 L40.8,78.5Z M48.4,41.0 L48.9,41.0 L48.9,42.0 L48.4,41.0Z M44.8,43.1 L44.8,42.1 L45.3,42.0 L44.8,43.1Z M43.2,41.6 L43.7,41.0 L43.7,42.1 L43.2,41.6Z M43.7,55.4 L44.3,54.4 L44.3,55.4 L43.7,55.4Z M42.3,73.1 L42.9,73.1 L42.9,74.1 L42.3,73.1Z M60.3,69.5 L60.9,69.5 L61.4,70.5 L60.3,69.5Z M47.3,45.8 L47.9,45.1 L47.9,46.1 L47.3,45.8Z M42.1,46.2 L42.1,45.2 L43.0,45.2 L42.1,46.2Z M39.1,52.4 L40.1,52.9 L39.1,53.4 L39.1,52.4Z M72.3,71.8 L73.9,72.4 L72.3,72.4 L72.3,71.8Z M66.8,28.7 L66.8,28.0 L67.9,28.0 L66.8,28.7Z M42.2,49.3 L43.2,49.3 L43.2,50.3 L42.2,49.3Z M47.3,35.8 L47.9,33.8 L47.9,35.8 L47.3,35.8Z M50.2,77.5 L51.2,77.5 L51.2,78.5 L50.2,77.5Z M70.3,71.3 L71.3,71.3 L70.8,72.8 L70.3,71.3Z M71.8,75.5 L73.4,75.0 L73.9,76.0 L71.8,75.5Z M139.4,116.2 L139.9,115.8 L142.0,118.0 L139.4,116.2Z M61.8,36.1 L63.7,36.1 L63.7,37.1 L61.8,36.1Z M72.4,77.0 L74.0,76.5 L74.0,77.6 L72.4,77.0Z M42.3,71.1 L43.0,68.9 L42.9,72.1 L42.3,71.1Z M80.0,49.5 L81.0,48.7 L81.0,50.2 L80.0,49.5Z M90.4,97.6 L91.8,95.8 L91.8,97.9 L90.4,97.6Z M78.6,65.1 L78.6,63.6 L80.1,63.3 L78.6,65.1Z M79.5,52.5 L81.0,52.6 L81.5,54.3 L79.5,52.5Z M88.6,80.1 L89.6,79.9 L89.8,81.8 L88.6,80.1Z M91.0,93.4 L92.1,92.1 L92.4,94.5 L91.0,93.4Z M41.2,53.4 L42.7,53.4 L42.7,56.1 L41.2,53.4Z M44.8,14.8 L46.4,14.3 L47.4,17.3 L44.8,14.8Z M71.8,69.5 L72.5,66.7 L74.0,67.7 L71.8,69.5Z M59.7,15.3 L59.8,13.3 L61.2,13.4 L61.7,15.6 L59.7,15.3Z M74.9,48.7 L76.3,49.9 L78.0,48.5 L78.0,50.0 L75.2,50.2 L74.9,48.7Z M74.0,38.7 L74.0,36.7 L76.1,36.7 L76.0,38.7 L74.0,38.7Z M69.9,23.9 L72.0,22.7 L71.0,25.9 L69.9,23.9Z M87.7,55.3 L87.7,51.1 L88.1,53.4 L89.7,51.1 L89.7,55.2 L87.7,55.3Z M83.9,54.6 L83.9,50.8 L85.9,51.0 L86.3,54.0 L85.3,54.9 L84.4,52.8 L83.9,54.6Z M100.5,95.8 L100.5,91.8 L103.9,94.9 L100.5,95.8Z M85.0,82.1 L92.0,83.7 L92.3,85.7 L87.7,85.7 L88.7,85.1 L88.0,83.8 L86.2,85.1 L87.0,83.7 L85.0,82.1Z M47.9,39.9 L48.4,34.8 L51.5,34.9 L50.4,39.0 L51.5,41.5 L47.9,39.9Z M87.7,118.4 L88.9,116.5 L88.1,114.1 L90.5,112.7 L91.6,116.5 L93.6,117.0 L92.6,119.3 L87.7,118.4Z M92.4,91.6 L93.3,86.3 L95.6,85.7 L96.5,88.7 L95.4,95.4 L93.4,94.9 L94.4,93.3 L92.4,91.6Z M59.6,21.6 L59.7,17.6 L63.7,17.6 L63.8,19.6 L61.7,20.6 L63.8,21.1 L63.7,23.7 L61.7,23.7 L61.2,25.7 L59.7,24.7 L59.6,21.6Z M80.1,77.9 L83.8,77.4 L83.8,75.4 L85.7,75.6 L85.7,74.0 L88.8,74.1 L86.4,79.8 L85.2,78.1 L82.9,79.1 L83.5,81.5 L82.0,81.4 L82.4,78.9 L80.1,77.9Z M69.3,62.5 L70.4,62.0 L69.8,58.3 L76.0,58.4 L76.1,62.6 L69.3,62.5Z M71.0,27.4 L76.1,28.9 L76.1,30.6 L80.1,32.7 L80.1,26.3 L84.1,26.3 L84.1,22.0 L88.1,24.3 L87.2,26.5 L84.1,26.3 L83.7,28.0 L84.7,29.6 L86.2,28.6 L86.2,38.8 L88.2,39.8 L86.7,40.9 L86.1,44.9 L88.1,44.9 L88.0,46.8 L76.1,47.9 L74.9,46.4 L76.3,46.5 L76.2,44.5 L71.8,44.6 L71.9,42.4 L78.0,41.7 L78.1,38.7 L80.1,38.7 L80.1,34.2 L76.1,34.7 L76.1,30.6 L73.1,29.5 L72.1,30.6 L71.0,27.4Z M43.2,51.9 L44.3,52.3 L43.7,46.2 L44.8,46.2 L44.8,49.2 L47.3,47.2 L48.4,49.2 L48.4,46.2 L53.5,46.2 L50.9,43.1 L54.0,44.1 L53.9,47.2 L56.5,47.2 L55.5,44.1 L59.6,44.1 L58.5,45.2 L59.4,49.2 L67.7,50.1 L67.7,52.1 L63.1,53.2 L63.5,60.3 L66.4,60.3 L64.8,61.3 L65.1,64.4 L65.9,61.6 L67.7,62.5 L68.8,60.4 L67.7,64.5 L72.0,64.1 L71.9,66.1 L70.8,68.7 L65.0,70.5 L61.9,69.4 L61.9,66.9 L59.9,65.9 L60.9,67.4 L60.1,69.0 L57.3,68.0 L53.1,70.6 L53.2,68.5 L50.7,67.6 L50.7,70.7 L47.1,70.9 L47.9,58.5 L48.4,60.5 L50.8,59.4 L50.6,61.5 L51.3,58.4 L52.8,58.3 L52.3,56.3 L48.4,57.4 L48.9,54.4 L46.8,54.4 L45.8,56.4 L45.8,54.4 L44.8,54.9 L43.2,51.9Z "/><path d="M93.7,79.8 L102.5,91.8 L114.7,91.7 L114.8,87.6 L120.9,87.6 L120.8,91.7 L124.9,91.7 L124.9,95.8 L132.9,95.8 L133.0,97.8 L134.9,97.8 L134.9,95.7 L145.0,95.9 L144.8,70.7 L146.9,69.6 L146.9,67.1 L153.2,67.7 L153.3,62.9 L155.3,62.8 L155.3,54.8 L166.7,54.6 L167.2,58.7 L171.3,58.6 L170.8,55.6 L172.4,58.6 L174.1,58.6 L174.0,56.7 L178.1,56.8 L178.0,50.8 L175.9,52.7 L175.9,49.7 L178.0,48.8 L178.0,42.6 L184.6,39.6 L186.1,39.6 L186.2,46.2 L190.2,46.7 L190.2,50.9 L201.3,51.0 L201.3,46.9 L205.3,46.9 L205.3,38.8 L209.3,38.8 L209.3,30.7 L211.0,27.0 L213.1,26.1 L211.4,25.6 L212.2,23.0 L214.9,24.5 L223.1,17.2 L227.0,19.1 L225.5,20.5 L227.3,22.5 L233.5,22.6 L232.6,20.3 L233.5,14.5 L220.4,14.5 L221.4,13.7 L221.4,2.3 L223.4,2.3 L223.4,-2.0 L221.7,-1.8 L224.2,-8.9 L231.3,-13.2 L231.6,-9.8 L236.8,-9.8 L237.6,-11.6 L235.2,-11.0 L235.1,-13.8 L231.6,-17.4 L229.5,-15.3 L229.5,-17.9 L231.1,-17.9 L207.9,-42.0 L206.4,-33.3 L208.9,-33.3 L207.6,-26.1 L205.2,-26.1 L201.4,-4.6 L204.5,3.1 L202.0,3.5 L199.6,10.3 L194.2,16.3 L194.2,30.7 L153.3,29.6 L153.2,13.5 L96.0,13.8 L95.8,79.6 L93.7,79.8Z M128.6,57.1 L129.6,56.5 L129.6,57.0 L128.6,57.1Z M132.5,61.1 L133.6,60.1 L133.6,61.1 L132.5,61.1Z M132.5,59.3 L133.1,59.0 L133.1,59.3 L132.5,59.3Z M132.5,61.6 L133.6,61.6 L133.6,61.7 L132.5,61.6Z M132.6,62.1 L132.6,61.8 L133.6,61.9 L132.6,62.1Z M133.6,63.1 L134.1,62.8 L134.1,63.1 L133.6,63.1Z M134.1,62.3 L134.6,62.1 L134.6,62.3 L134.1,62.3Z M205.3,30.4 L209.3,28.6 L209.0,30.7 L205.3,30.4Z M209.3,26.2 L209.3,24.8 L210.8,24.1 L209.3,26.2Z M211.9,-2.8 L211.9,-4.2 L214.8,-4.2 L214.8,-2.8 L211.9,-2.8Z M215.4,19.4 L218.4,17.5 L217.4,20.5 L215.4,19.4Z M219.1,5.7 L220.6,4.5 L220.7,5.7 L219.1,5.7Z M223.4,-10.6 L223.4,-16.2 L225.5,-16.2 L225.5,-13.8 L227.1,-13.8 L223.4,-10.6Z "/><path d="M107.7,128.3 L151.5,128.3 L142.0,118.2 L143.3,120.4 L114.4,120.5 L111.2,126.5 L111.2,124.4 L109.1,124.4 L107.7,128.3Z M139.4,116.1 L142.0,118.0 L139.9,115.8 L139.4,116.1Z M95.5,125.6 L95.5,128.4 L103.6,128.4 L103.5,126.3 L99.5,126.4 L99.4,124.3 L95.5,125.6Z M95.5,120.2 L95.5,122.3 L97.2,122.3 L97.2,120.2 L95.5,120.2Z "/><path d="M160.3,140.9 L160.4,152.2 L172.4,154.2 L172.5,157.2 L176.3,157.3 L176.3,159.3 L178.2,159.3 L180.1,155.8 L184.1,155.3 L184.1,147.9 L176.3,136.6 L176.1,128.5 L171.4,128.5 L168.0,125.1 L168.0,136.9 L166.1,136.8 L166.2,139.3 L160.3,140.9Z "/><path d="M25.7,114.1 L30.7,114.3 L30.9,121.3 L32.0,121.3 L30.2,136.9 L30.7,145.5 L38.9,145.5 L39.8,153.6 L41.9,154.5 L42.1,156.6 L47.1,156.6 L47.0,112.2 L28.3,112.2 L25.7,114.1Z "/><path d="M47.0,162.9 L47.0,170.0 L58.9,170.0 L58.9,173.1 L57.3,171.0 L55.7,172.0 L55.9,178.3 L50.6,178.3 L51.0,184.3 L55.3,184.2 L55.3,185.4 L61.4,182.1 L63.1,178.2 L71.6,178.0 L71.6,169.9 L79.8,169.8 L80.0,161.5 L95.6,160.9 L95.5,120.2 L63.5,120.5 L63.6,128.6 L47.2,128.5 L47.0,162.9Z "/><path d="M136.7,112.2 L151.5,128.3 L159.8,128.6 L160.3,140.9 L166.2,139.3 L166.1,136.8 L168.0,136.9 L168.0,125.1 L171.4,128.5 L176.1,128.5 L176.2,124.4 L182.9,124.5 L191.6,119.6 L193.7,110.0 L189.3,110.3 L190.1,103.4 L196.1,88.2 L185.4,90.0 L185.2,88.3 L183.2,87.9 L185.5,85.1 L186.7,79.1 L175.8,79.1 L174.4,83.4 L173.8,79.1 L169.7,79.6 L169.6,87.3 L163.3,87.3 L163.4,85.2 L165.5,85.1 L165.5,79.1 L161.3,79.1 L161.3,69.9 L165.6,66.8 L164.5,66.8 L166.0,65.8 L165.9,63.6 L161.3,64.0 L161.3,66.7 L158.0,66.8 L158.0,63.8 L156.3,62.8 L156.3,54.8 L155.3,54.8 L155.3,62.8 L153.3,62.9 L153.2,67.7 L146.9,67.1 L146.9,69.6 L144.8,70.7 L145.0,95.9 L161.2,95.6 L161.2,112.1 L141.5,112.2 L140.7,114.1 L140.7,112.2 L139.0,112.2 L138.1,110.1 L136.7,112.2Z "/><path d="M46.9,191.4 L48.1,226.9 L108.9,226.0 L111.4,217.7 L114.6,218.2 L115.5,215.1 L119.6,213.5 L119.5,206.4 L120.5,206.2 L119.5,204.9 L123.6,204.4 L123.8,209.5 L127.6,206.1 L127.6,201.4 L132.6,201.7 L135.7,199.0 L135.7,193.5 L119.6,193.5 L119.6,161.1 L80.0,161.5 L79.8,169.8 L71.6,169.9 L71.6,178.0 L63.1,178.2 L61.4,182.1 L55.3,185.4 L55.3,184.2 L51.0,184.3 L50.6,178.3 L55.9,178.3 L55.7,172.0 L57.3,171.0 L58.9,173.1 L58.9,170.0 L47.0,170.0 L46.9,191.4Z "/><path d="M95.5,132.1 L95.6,160.9 L119.6,161.1 L119.6,193.5 L135.7,193.5 L135.8,189.5 L143.9,189.5 L144.0,185.4 L137.9,185.5 L138.0,182.5 L135.9,182.5 L136.0,178.4 L138.0,177.3 L136.0,176.3 L136.0,173.3 L144.1,171.1 L144.0,167.1 L148.0,165.2 L150.1,160.2 L152.2,159.9 L151.9,157.6 L153.9,156.2 L160.4,157.4 L160.4,153.2 L162.2,153.1 L160.4,152.2 L159.8,128.6 L110.4,127.4 L95.5,128.4 L95.5,132.1Z "/></g><g opacity=".45"><polyline points="111.4,155.2 109.9,150.2 110.6,138.1 112.7,134.0 114.6,130.3 118.7,118.6" fill="none" stroke="#d1a13c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(111.4,149.2) scale(1.6)" opacity=".9" style="filter:saturate(.6)">
+<rect x="-7" y="-4" width="3" height="18" fill="#d1a13c"/><rect x="4" y="-4" width="3" height="18" fill="#d1a13c"/>
+<path d="M-22,-14 Q-14,-26 0,-27 Q14,-26 22,-14 Q14,-2 0,-1 Q-14,-2 -22,-14Z" fill="#ded6c1" stroke="#d1a13c" stroke-width="2.2"/>
+<path d="M-12,-14 H12" stroke="#b3261e" stroke-width="3"/>
+<path d="M0,-40 L2.2,-33 L9,-33 L3.5,-29 L5.6,-22.5 L0,-26.5 L-5.6,-22.5 L-3.5,-29 L-9,-33 L-2.2,-33Z" fill="#b3261e"/>
+</g><g transform="translate(118.7,118.6) scale(1.6)" fill="#d1a13c"><rect x="-1.5" y="-30" width="3" height="32"/><ellipse cx="0" cy="-30" rx="6" ry="3.5"/><rect x="-0.8" y="-42" width="1.6" height="12"/></g></g></svg>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Frequently Asked Questions</h2>
+      <details><summary>What does it cost?</summary><p>We charge a flat rate for most services, so you know the price before we start. See our <a href="#prices">prices</a>. There is a $200 minimum for all services.</p></details>
+      <details><summary>How long does it take?</summary><p>A TV wall mount takes 1–2 hours. Hiding the wires in the wall adds 30 minutes to an hour.</p></details>
+      <details><summary>Can you hide the wires in the wall?</summary><p>Usually. In-wall concealment starts at $150 and includes an outlet behind the TV if needed, and hides the audio/video and power cables. It isn't possible in every wall, and often not over fireplaces. If it isn't, we hide them outside the wall with a low-profile cover, from $50.</p></details>
+      <details><summary>Can you mount over a fireplace?</summary><p>Yes, on drywall, brick, stone or tile. We'll go over the height and the wire options with you before we drill.</p></details>
+      <details><summary>Do you bring the mount?</summary><p>Use yours, or we bring a top-quality one. Fixed or tilt: $50 for TVs 60" and under, $75 over 60". Full motion: $75 for 60" and under, $100 over 60". Ultra slim full motion: $125.</p></details>
+      <details><summary>How do I pay?</summary><p>Payment is collected after the job is done: cash, credit card, Apple Pay, PayPal, Venmo or Cash App.</p></details>
+      <details><summary>What training do you have?</summary><p>Our founder is CompTIA A+ certified and has completed hundreds of hours of corporate training on low voltage electrical systems, tens of thousands of hours of on-the-job experience, technical school for IT and computer networks, and decades of study across the tech industry. Every technician works under him, to the same checklist.</p></details>
+      <details><summary>Who do you work with?</summary><p>Homeowners, renters and businesses across the Las Vegas Valley.</p></details>
+      <details><summary>Are you a licensed contractor?</summary><p>For the record, Vegas Installers is not a state licensed contractor.</p></details>
+    </div>
+  </section>
+
+  <section class="dark" id="book">
+    <div class="wrap">
+      <h2>Book now</h2>
+      <p>Answer a few quick questions and see your price before you book.</p>
+      <div class="box">
+        <!-- Zenbooker booking form: the TV Mounting service (inline embed, resizes itself) -->
+        <link href="https://cdn.zenbooker.com/widget/latest/zenbooker.css" rel="stylesheet">
+        <script src="https://cdn.zenbooker.com/widget/latest/zenbooker.js"></script>
+        <div id="zenbooker-embed" class="zen-wrapper"><div class="zenbooker-inline-widget-autoresize" data-url="https://widget.zenbooker.com/book/1796804507290x251219254490816520?embed=true&amp;preselected-service=1796840633213x638935868072247800&amp;inline-embed=true" style="min-width: 320px; border: 0; vertical-align: bottom;"></div></div>
+        <p class="book-alt">Prefer to talk? Call or text <a href="tel:+17254258324">725-425-8324</a>.</p>
+      </div>
+    </div>
+  </section>
 
   <footer>
-    <p>© <span id="y"></span> Vegas Installers</p>
-    <p><strong>Not a Nevada State licensed contractor.</strong></p>
+    <div class="wrap">
+      <a class="brand" href="#"><img src="img/logo-shield.png" alt=""><span>Vegas Installers</span></a>
+      <div>TV mounting · Wire concealment · Home theater · Soundbars<br>Serving the Las Vegas Valley · Call or text <a href="tel:+17254258324">725-425-8324</a></div>
+      <nav>
+        <a href="#prices">Prices</a>
+        <a href="gallery.html">Our work</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#book">Book</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://forms.gle/3xmcSxx4C8gq839q8">Join our team</a>
+      </nav>
+      <div class="license">© <span id="y">2026</span> Vegas Installers. Not a state licensed contractor.</div>
+    </div>
   </footer>
+
+
+
+  <nav class="bar" aria-label="Contact">
+    <a href="tel:+17254258324">Call</a>
+    <a href="sms:+17254258324">Text</a>
+    <a class="book" href="#book">Book</a>
+  </nav>
 
   <script>
     document.getElementById('y').textContent = new Date().getFullYear();
-
-    (function(){
-      const carousel = document.getElementById('heroCarousel');
-      const track = carousel.querySelector('.carousel-track');
-      const slides = Array.from(track.children);
-      const prevBtn = carousel.querySelector('.prev');
-      const nextBtn = carousel.querySelector('.next');
-      const dotsNav = document.getElementById('heroDots');
-
-      let index = 0;
-      let startX = 0;
-      let currentX = 0;
-      let isDragging = false;
-      const slideCount = slides.length;
-      const autoMs = 4500;
-      let timer;
-
-      slides.forEach((_, i) => {
-        const b = document.createElement('button');
-        b.setAttribute('aria-label', 'Go to slide ' + (i+1));
-        if(i===0) b.classList.add('active');
-        b.addEventListener('click', () => goTo(i));
-        dotsNav.appendChild(b);
-      });
-
-      function update() {
-        const offset = -index * 100;
-        track.style.transform = 'translateX(' + offset + '%)';
-        dotsNav.querySelectorAll('button').forEach((d, i) => {
-          d.classList.toggle('active', i === index);
-        });
+    // Sections ease in as they scroll into view; the header gains a shadow once the page scrolls.
+    (function () {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var top = document.querySelector('.top');
+      window.addEventListener('scroll', function () { top.classList.toggle('scrolled', window.scrollY > 10); }, { passive: true });
+      if (reduce || !('IntersectionObserver' in window)) return;
+      var els = document.querySelectorAll('section:not(.hero) .wrap');
+      els.forEach(function (e) { e.classList.add('reveal'); });
+      var io = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('shown'); io.unobserve(en.target); } }); }, { threshold: .12 });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+    // Hero gallery: arrows (or the side photos) step through the installs; the side photos are toned black and gold.
+    (function () {
+      var photos = [   // [file, description, framing]
+        ['img/gal-reef-sq.jpg', 'TV mounted level between two wall speakers, no wires showing', 'center center'],
+        ['img/work3.jpg', 'TV mounted on a gray tile fireplace wall, wires hidden', 'center center'],
+        ['img/work4.jpg', 'TV mounted on a stone wall in an outdoor kitchen', 'center center'],
+        ['img/work2.jpg', 'TV on a black stone feature wall over a linear fireplace', 'center 32%'],
+        ['img/work1.jpg', 'TV mounted on a stone fireplace wall', 'center center'],
+        ['img/work6.jpg', 'TV mounted on a living room wall, wires hidden', 'center center']
+      ];
+      var g = document.getElementById('gallery'); if (!g) return;
+      var left = g.querySelector('.left'), mid = g.querySelector('.mid'), right = g.querySelector('.right');
+      var i = 0, n = photos.length;
+      // Each slot holds two images; the new photo loads into the hidden one and crossfades over the old.
+      function setSlot(slot, k, isMid) {
+        var cur = slot.querySelector('img.on'), nxt = cur.nextElementSibling || cur.previousElementSibling;
+        if (cur.getAttribute('src') === photos[k][0]) return;
+        nxt.alt = isMid ? photos[k][1] : '';
+        nxt.style.objectPosition = photos[k][2];
+        var swap = function () { nxt.classList.add('on'); cur.classList.remove('on'); };
+        nxt.onload = swap; nxt.src = photos[k][0];
+        if (nxt.complete && nxt.naturalWidth) swap();
       }
-
-      function goTo(i) {
-        index = (i + slideCount) % slideCount;
-        update();
-        restart();
+      function show() {
+        setSlot(left, (i - 1 + n) % n, false);
+        setSlot(mid, i, true);
+        setSlot(right, (i + 1) % n, false);
       }
-
-      function next(){ goTo(index+1); }
-      function prev(){ goTo(index-1); }
-
-      prevBtn.addEventListener('click', prev);
-      nextBtn.addEventListener('click', next);
-
-      track.addEventListener('touchstart', (e)=>{
-        isDragging = true; startX = e.touches[0].clientX; currentX = startX; stop();
-      }, {passive:true});
-
-      track.addEventListener('touchmove', (e)=>{
-        if(!isDragging) return;
-        currentX = e.touches[0].clientX;
-      }, {passive:true});
-
-      track.addEventListener('touchend', ()=>{
-        if(!isDragging) return;
-        const dx = currentX - startX;
-        if (Math.abs(dx) > 40) { dx < 0 ? next() : prev(); }
-        isDragging = false; restart();
-      });
-
-      function start(){ timer = setInterval(next, autoMs); }
-      function stop(){ clearInterval(timer); }
-      function restart(){ stop(); start(); }
-
-      start();
-      window.addEventListener('visibilitychange', ()=>{
-        if (document.hidden) stop(); else start();
-      });
-      window.addEventListener('resize', update);
+      var live = g.querySelector('video.live');
+      function go(d) {
+        if (live) { var v = live; live = null; v.classList.add('gone'); setTimeout(function () { v.pause(); v.remove(); }, 300); }
+        i = (i + d + n) % n; show();
+      }
+      g.querySelector('.prev').addEventListener('click', function () { go(-1); });
+      g.querySelector('.next').addEventListener('click', function () { go(1); });
+      left.addEventListener('click', function () { go(-1); });
+      right.addEventListener('click', function () { go(1); });
+      var x0 = null;
+      g.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      g.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); x0 = null; });
+      photos.forEach(function (p) { var im = new Image(); im.src = p[0]; });
+      show();
+    })();
+    // Printed pieces link here with ?code=XXXX; the code is shown so the visitor can use it when booking.
+    (function () {
+      var code = (new URLSearchParams(location.search).get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+      try { if (code) sessionStorage.setItem('vi_code', code); else code = sessionStorage.getItem('vi_code') || ''; } catch (e) {}
+      if (!code) return;
+      var n = document.getElementById('code-note');
+      n.textContent = 'Your code ' + code + ' is saved. Add it in the comments box when you book, or mention it when you call or text.';
+      n.style.display = 'block';
     })();
   </script>
 </body>
