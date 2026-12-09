@@ -52,8 +52,6 @@
 
       <div class="ctas">
         <a class="btn primary" href="#book">Book now</a>
-        <a class="btn ghost" href="sms:+17254258324">Text us</a>
-        <a class="btn ghost" href="tel:+17254258324">Call 725-425-8324</a>
       </div>
       <p class="trustline"><span class="stars">★★★★★</span> Nearly 200 five&#8209;star reviews <i>·</i> Guaranteed workmanship <i>·</i> Call for same&#8209;day appointments</p>
       <p class="note">Serving the Las Vegas Valley.</p>
@@ -293,18 +291,6 @@
   </footer>
 
 
-  <div class="bookfab" id="bookfab">
-    <div class="bookpanel" id="bookpanel" role="dialog" aria-label="Book now" hidden>
-      <div class="bp-head"><b>Book now</b><button type="button" class="bp-close" aria-label="Close">&times;</button></div>
-      <div id="zb-widget"><!-- ZENBOOKER BOOKING WIDGET: paste its embed code here --></div>
-      <div class="bp-fallback">
-        <p>Online booking opens soon. Call or text and we'll set a time with you.</p>
-        <a class="btn primary" href="sms:+17254258324">Text 725-425-8324</a>
-        <a class="btn ghost" href="tel:+17254258324">Call</a>
-      </div>
-    </div>
-    <button type="button" class="fab" aria-controls="bookpanel" aria-expanded="false">Book now</button>
-  </div>
 
   <nav class="bar" aria-label="Contact">
     <a href="tel:+17254258324">Call</a>
@@ -314,15 +300,6 @@
 
   <script>
     document.getElementById('y').textContent = new Date().getFullYear();
-    // Bottom-right Book now widget: opens the booking panel (Zenbooker's widget will live in #zb-widget).
-    (function () {
-      var f = document.getElementById('bookfab'); if (!f) return;
-      var p = document.getElementById('bookpanel'), b = f.querySelector('.fab');
-      function set(open) { p.hidden = !open; b.setAttribute('aria-expanded', open); f.classList.toggle('open', open); }
-      b.addEventListener('click', function () { set(p.hidden); });
-      f.querySelector('.bp-close').addEventListener('click', function () { set(false); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
-    })();
     // Sections ease in as they scroll into view; the header gains a shadow once the page scrolls.
     (function () {
       var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
