@@ -1,8 +1,8 @@
 // Site analytics. Fill in an ID to turn that service on; an empty ID loads nothing.
 const VI_ANALYTICS = {
-  ga4: '',        // Google Analytics 4 measurement ID, e.g. G-XXXXXXXXXX
-  metaPixel: '',  // Meta Pixel ID (digits)
-  cfBeacon: ''    // Cloudflare Web Analytics token (not needed if Cloudflare injects it automatically)
+  ga4: 'G-EGJEQ57SR7',  // Google Analytics 4 measurement ID (property vegasinstallers.com, account Vegas Installers)
+  metaPixel: '1331361555790920',  // Meta Pixel ID ("Vegas Installers Pixel", ad account 68681682)
+  cfBeacon: ''    // not needed: Cloudflare injects Web Analytics automatically for vegasinstallers.com
 };
 
 (function () {
