@@ -27,10 +27,22 @@
   </header>
 
   <section class="hero">
-    <div class="strip">
-      <img class="side" src="img/work1.jpg" alt="TV mounted on a stone fireplace wall">
-      <img src="img/work3.jpg" alt="TV mounted on a gray tile fireplace wall, wires hidden">
-      <img class="side" src="img/work4.jpg" alt="TV mounted on a stone wall in an outdoor kitchen">
+    <div class="strip" id="gallery" aria-roledescription="carousel" aria-label="Recent installs">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <filter id="duotone" color-interpolation-filters="sRGB">
+          <feColorMatrix type="saturate" values="0"/>
+          <feComponentTransfer>
+            <feFuncR type="table" tableValues="0.055 0.82 0.93"/>
+            <feFuncG type="table" tableValues="0.043 0.63 0.90"/>
+            <feFuncB type="table" tableValues="0.043 0.235 0.82"/>
+          </feComponentTransfer>
+        </filter>
+      </svg>
+      <button class="garrow prev" type="button" aria-label="Previous photo">&#8249;</button>
+      <img class="side left" alt="" src="img/work1.jpg">
+      <img class="mid" alt="" src="img/work3.jpg">
+      <img class="side right" alt="" src="img/work4.jpg">
+      <button class="garrow next" type="button" aria-label="Next photo">&#8250;</button>
     </div>
     <div class="wrap copy">
       <h1>Mount your TV. Hide the wires.</h1>
@@ -175,6 +187,37 @@
 
   <script>
     document.getElementById('y').textContent = new Date().getFullYear();
+    // Hero gallery: arrows (or the side photos) step through the installs; the side photos are toned black and gold.
+    (function () {
+      var photos = [
+        ['img/work3.jpg', 'TV mounted on a gray tile fireplace wall, wires hidden'],
+        ['img/work4.jpg', 'TV mounted on a stone wall in an outdoor kitchen'],
+        ['img/work2.jpg', 'TV on a black stone feature wall over a linear fireplace'],
+        ['img/hero.jpg', 'TV mounted between surround speakers, no wires showing'],
+        ['img/work1.jpg', 'TV mounted on a stone fireplace wall'],
+        ['img/work6.jpg', 'TV mounted on a living room wall, wires hidden'],
+        ['img/work5.jpg', 'TV mounted between surround speakers with a subwoofer below']
+      ];
+      var g = document.getElementById('gallery'); if (!g) return;
+      var left = g.querySelector('.left'), mid = g.querySelector('.mid'), right = g.querySelector('.right');
+      var i = 0, n = photos.length;
+      function show() {
+        [[left, i - 1], [mid, i], [right, i + 1]].forEach(function (p) {
+          var k = (p[1] % n + n) % n; p[0].src = photos[k][0]; p[0].alt = p[0] === mid ? photos[k][1] : '';
+        });
+        mid.classList.remove('in'); void mid.offsetWidth; mid.classList.add('in');
+      }
+      function go(d) { i = (i + d + n) % n; show(); }
+      g.querySelector('.prev').addEventListener('click', function () { go(-1); });
+      g.querySelector('.next').addEventListener('click', function () { go(1); });
+      left.addEventListener('click', function () { go(-1); });
+      right.addEventListener('click', function () { go(1); });
+      var x0 = null;
+      g.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      g.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); x0 = null; });
+      photos.forEach(function (p) { var im = new Image(); im.src = p[0]; });
+      show();
+    })();
     // Printed pieces link here with ?code=XXXX; the code is shown so the visitor can use it when booking.
     (function () {
       var code = (new URLSearchParams(location.search).get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
