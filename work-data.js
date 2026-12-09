@@ -2,7 +2,7 @@
 // review: a real customer review shown beside the photo.
 window.VI_WORK = [
  {
-  "img": "img/work/reef-living.jpg",
+  "img": "img/work/reef-living.jpg?v=2",
   "alt": "TV between wall speakers, no wires showing",
   "wires": "none",
   "where": "living",
