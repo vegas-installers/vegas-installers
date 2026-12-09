@@ -8,7 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
+  <script src="work-data.js"></script>
+  <script src="portfolio.js" defer></script>
   <script src="analytics.js?v=3" defer></script>
 </head>
 <body>
@@ -40,7 +42,7 @@
       </svg>
       <button class="garrow prev" type="button" aria-label="Previous photo">&#8249;</button>
       <div class="slot side left"><img class="on" alt="" src="img/work6.jpg"><img alt=""></div>
-      <div class="slot mid"><img class="on" alt="" src="img/gal-reef.jpg"><img alt=""><video class="live" src="img/reef-loop.mp4?v=2" poster="img/gal-reef.jpg" autoplay muted loop playsinline preload="auto" aria-label="Reef video playing on a mounted TV"></video></div>
+      <div class="slot mid"><img class="on" alt="" src="img/gal-reef-sq.jpg"><img alt=""><video class="live" src="img/reef-loop.mp4?v=4" poster="img/gal-reef-sq.jpg" autoplay muted loop playsinline preload="auto" aria-label="Reef video playing on a mounted TV"></video></div>
       <div class="slot side right"><img class="on" alt="" src="img/work3.jpg"><img alt=""></div>
       <button class="garrow next" type="button" aria-label="Next photo">&#8250;</button>
     </div>
@@ -50,10 +52,87 @@
 
       <div class="ctas">
         <a class="btn primary" href="#book">Book now</a>
-        <a class="btn ghost" href="sms:+17254258324">Text a photo of your wall</a>
+        <a class="btn ghost" href="sms:+17254258324">Text us</a>
         <a class="btn ghost" href="tel:+17254258324">Call 725-425-8324</a>
       </div>
-      <p class="trustline"><span class="stars">★★★★★</span> Founder's 100+ five&#8209;star reviews <i>·</i> Guaranteed workmanship <i>·</i> Call for same&#8209;day appointments</p>
+      <p class="trustline"><span class="stars">★★★★★</span> Nearly 200 five&#8209;star reviews <i>·</i> Guaranteed workmanship <i>·</i> Call for same&#8209;day appointments</p>
+      <p class="note">Serving the Las Vegas Valley.</p>
+      <p class="code-note" id="code-note"></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="kicker">Every install, done right the first time</span>
+      <h2>Let us do the heavy lifting</h2>
+      <p style="max-width:780px">Let's face it. Buying a new TV and having it installed can turn out to be a pretty mean task. Our straightforward options and expert technicians make life much easier. We founded Vegas Installers with exactly this in mind: we turn your living room into the theater-like experience you've been dreaming of. We're the perfect blend of quality and value, and every job gets the same checklist.</p>
+      <div class="checks">
+        <div><i>✓</i><b>Level and centered</b>Checked before we drill and again once the TV is up.</div>
+        <div><i>✓</i><b>Securely attached to studs</b>Anchored into the framing, not just the drywall.</div>
+        <div><i>✓</i><b>Devices connected and programmed</b>Cable box, streaming, soundbar and remote, ready to use.</div>
+        <div><i>✓</i><b>Wires hidden</b>Low profile outside the wall, or in the wall with a real outlet.</div>
+        <div><i>✓</i><b>Top-quality mounts available</b>Fixed, tilt, full motion and ultra slim, on the truck.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="prices">
+    <div class="wrap cols">
+      <div>
+        <h2>Prices</h2>
+        <table class="menu">
+          <tr><td>TV mounting, 60" and under</td><td>$100</td></tr>
+          <tr><td>TV mounting, over 60"</td><td>$150</td></tr>
+          <tr><td>Wire concealment, outside the wall (low profile)</td><td>from $50</td></tr>
+          <tr><td>In-wall concealment, real outlet behind the TV</td><td>from $150</td></tr>
+          <tr><td>Concrete, brick, tile or stone</td><td>+$75</td></tr>
+          <tr><td>Soundbar mounted</td><td>$50</td></tr>
+        </table>
+        <h3 class="subhead">Brackets</h3>
+        <table class="menu matrix">
+          <tr><th></th><th>60" and under</th><th>Over 60"</th></tr>
+          <tr><td>Fixed or tilt</td><td>$50</td><td>$75</td></tr>
+          <tr><td>Full motion</td><td>$75</td><td>$100</td></tr>
+          <tr><td>Ultra slim, about 1" from the wall</td><td colspan="2">$125</td></tr>
+        </table>
+        <p class="fine">TV mounting includes connecting and setting up your devices. $200 minimum for all services. Parts such as cables and mounts are additional.</p>
+      </div>
+      <div>
+        <h3 style="color:var(--gold)">Have a coupon code?</h3>
+        <p>Codes from our mailers, door hangers and ads are honored when you book. Enter yours in the booking form, or mention it when you call or text.</p>
+        <p class="fine">Must present coupon at time of purchase. One coupon per job. Subject to <a href="terms.html">terms of service</a> and availability.</p>
+        <a class="btn primary" href="#book" style="margin-top:8px">Book now</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Recent work</h2>
+      <div id="portfolio" data-limit="9">
+        <div class="pf-filters">
+          <label>Wires<select name="wires"><option value="none" selected>No wires showing</option><option value="cover">Slim cover on the wall</option><option value="all">Show all</option></select></label>
+          <label>Where<select name="where"><option value="all">Anywhere</option><option value="fireplace">Over a fireplace</option><option value="living">Living room &amp; bedroom</option><option value="outdoor">Outdoors</option></select></label>
+          <label>Wall<select name="wall"><option value="all">Any wall</option><option value="drywall">Drywall</option><option value="stone">Stone, brick &amp; tile</option></select></label>
+          <span class="pf-count"></span>
+        </div>
+        <div class="pf-grid"></div>
+        <button type="button" class="btn ghost pf-more" hidden>Show more of our work</button>
+      </div>
+      <div class="slot mid"><img class="on" alt="" src="img/gal-reef-sq.jpg"><img alt=""><video class="live" src="img/reef-loop.mp4?v=4" poster="img/gal-reef-sq.jpg" autoplay muted loop playsinline preload="auto" aria-label="Reef video playing on a mounted TV"></video></div>
+      <div class="slot side right"><img class="on" alt="" src="img/work3.jpg"><img alt=""></div>
+      <button class="garrow next" type="button" aria-label="Next photo">&#8250;</button>
+    </div>
+    <div class="wrap copy">
+      <h1>Mount your TV. Hide the wires.<span class="tagline">Leave the heavy lifting to us, without breaking a sweat.</span></h1>
+      <p class="sub">Go ahead and make your life a whole lot more comfortable. TV mounting done right the first time: in the studs, level, at the right height, wires hidden, and we clean up before we go.</p>
+
+      <div class="ctas">
+        <a class="btn primary" href="#book">Book now</a>
+        <a class="btn ghost" href="sms:+17254258324">Text us</a>
+        <a class="btn ghost" href="tel:+17254258324">Call 725-425-8324</a>
+      </div>
+      <p class="trustline"><span class="stars">★★★★★</span> Nearly 200 five&#8209;star reviews <i>·</i> Guaranteed workmanship <i>·</i> Call for same&#8209;day appointments</p>
       <p class="note">Serving the Las Vegas Valley.</p>
       <p class="code-note" id="code-note"></p>
     </div>
@@ -115,7 +194,7 @@
         <img src="img/work5.jpg" alt="TV mounted between surround speakers with a subwoofer below" loading="lazy">
         <img src="img/work6.jpg" alt="TV mounted on a living room wall, wires hidden" loading="lazy">
       </div>
-      <p><a href="gallery.html">See more of our work</a></p>
+      <p class="pf-link"><a href="gallery.html">See all our work</a></p>
     </div>
   </section>
 
@@ -123,7 +202,7 @@
     <div class="wrap">
       <h2>How it works</h2>
       <div class="steps" style="color:var(--ink)">
-        <div><h3>Tell us about your TV and wall</h3>Size, wall type, and whether you want the wires hidden. A photo of the wall helps.</div>
+        <div><h3>Answer a few quick questions</h3>How big is your TV? Where is it going: living room, bedroom, over a fireplace, outside? What's the wall: drywall, wood, brick, concrete or stone? Should it stay flat against the wall, tilt down, or swing out and angle left and right? And no wires showing at all, or is a slim cover on the wall okay? That's it. We've seen every wall.</div>
         <div><h3>Pick a time</h3>Same-day when available, otherwise next day.</div>
         <div><h3>We mount it and clean up</h3>We mount it, hide the wires, set up your devices, show you how it all works, and leave the place cleaner than we found it.</div>
       </div>
@@ -136,14 +215,16 @@
       <div>
         <span class="kicker">Founder's record · Tech Sonoma, California</span>
         <h2>Who's coming to your home</h2>
-        <p>Vegas Installers was founded by Spencer Tomosvary: 20+ years in low voltage and about 3,500 jobs at his previous company, Tech Sonoma.</p>
+        <p>Vegas Installers was founded by Spencer Tomosvary: 20+ years in low voltage and about 3,500 jobs at his previous company, Tech Sonoma, with a five-star record on Thumbtack, Yelp, Google and more.</p>
         <div class="stats">
-          <div><b>5.0</b><span>rating on Thumbtack</span></div>
-          <div><b>111</b><span>unsolicited reviews</span></div>
-          <div><b>166</b><span>hires on Thumbtack</span></div>
-          <div><b>4×</b><span>Top Pro</span></div>
+          <div><b>~200</b><span>five-star reviews</span></div>
+          <div><b>5.0</b><span>every rating, every site</span></div>
+          <div><b>3,500</b><span>jobs completed</span></div>
+          <div><b>20+</b><span>years in the trade</span></div>
         </div>
-        <p><a href="reviews.html">Read what Tech Sonoma customers said</a> · Make your life easier: leave the heavy lifting to us.</p>
+        <h3 class="team-h">Our team</h3>
+        <p>Spencer is CompTIA A+ certified, and every technician who comes to your home is background-checked, trained on his checklist and works under him. Same standard on every job: level, in the studs, wires hidden, devices set up, and the room left cleaner than we found it.</p>
+        <p><a href="reviews.html">Read the reviews</a> · Make your life easier: leave the heavy lifting to us.</p>
       </div>
     </div>
   </section>
@@ -166,7 +247,7 @@
 
   <section id="faq">
     <div class="wrap">
-      <h2>Questions</h2>
+      <h2>Frequently Asked Questions</h2>
       <details><summary>Can you hide the wires in the wall?</summary><p>Usually. In-wall concealment runs the wires through the wall a few feet, with a real outlet behind the TV when needed, from $150. It isn't possible in every wall, and often not over fireplaces. If it isn't, we hide them outside the wall with a low-profile cover, from $50.</p></details>
       <details><summary>Can you mount over a fireplace?</summary><p>Yes. We'll look at the wall and the height with you before we drill. Hiding the wires in the wall over a fireplace is often not possible; we'll go over the options.</p></details>
       <details><summary>Do you bring the mount?</summary><p>Use yours, or we bring a top-quality one. Fixed or tilt: $50 for TVs 60" and under, $75 over 60". Full motion: $75 for 60" and under, $100 over 60". Ultra slim, about 1" from the wall: $125.</p></details>
@@ -178,12 +259,12 @@
   <section class="dark" id="book">
     <div class="wrap">
       <h2>Book now</h2>
-      <p>Pick your TV size, wall and add-ons and see your price before you book.</p>
+      <p>Answer a few quick questions and see your price before you book.</p>
       <div class="box">
         <div id="zenbooker-embed"></div>
         <div class="fallback">
           <h3>Online booking opens soon</h3>
-          <p>Until then, text a photo of your wall or call, and we'll set a time with you.</p>
+          <p>Until then, call or text and we'll set a time with you.</p>
           <div class="ctas">
             <a class="btn primary" href="sms:+17254258324">Text 725-425-8324</a>
             <a class="btn ghost" href="tel:+17254258324" style="color:var(--ink);border-color:var(--ink)">Call</a>
@@ -217,7 +298,7 @@
       <div class="bp-head"><b>Book now</b><button type="button" class="bp-close" aria-label="Close">&times;</button></div>
       <div id="zb-widget"><!-- ZENBOOKER BOOKING WIDGET: paste its embed code here --></div>
       <div class="bp-fallback">
-        <p>Online booking opens soon. Text a photo of your wall or call, and we'll set a time with you.</p>
+        <p>Online booking opens soon. Call or text and we'll set a time with you.</p>
         <a class="btn primary" href="sms:+17254258324">Text 725-425-8324</a>
         <a class="btn ghost" href="tel:+17254258324">Call</a>
       </div>
@@ -256,7 +337,7 @@
     // Hero gallery: arrows (or the side photos) step through the installs; the side photos are toned black and gold.
     (function () {
       var photos = [   // [file, description, framing]
-        ['img/gal-reef.jpg', 'TV mounted level between two wall speakers, no wires showing', 'center center'],
+        ['img/gal-reef-sq.jpg', 'TV mounted level between two wall speakers, no wires showing', 'center center'],
         ['img/work3.jpg', 'TV mounted on a gray tile fireplace wall, wires hidden', 'center center'],
         ['img/work4.jpg', 'TV mounted on a stone wall in an outdoor kitchen', 'center center'],
         ['img/work2.jpg', 'TV on a black stone feature wall over a linear fireplace', 'center 32%'],

@@ -197,3 +197,27 @@ section[id] { scroll-margin-top: 72px; }
 .hero .strip video.live { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; transition: opacity .25s ease-in-out; }
 .hero .strip video.live.gone { opacity: 0; }
 @media (prefers-reduced-motion: reduce) { .hero .strip video.live { display: none; } }
+
+.team-h { font-family: var(--display); text-transform: uppercase; letter-spacing: .04em; font-size: 20px; margin: 22px 0 4px; }
+
+.pf-filters { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; margin: 6px 0 18px; }
+.pf-filters label { display: grid; gap: 4px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.pf-filters select { font: inherit; font-size: 16px; text-transform: none; letter-spacing: 0; color: var(--ink); padding: 9px 34px 9px 12px; border: 1px solid rgba(0,0,0,.18); border-radius: 8px; background: #fff; min-width: 190px; }
+.pf-count { margin-left: auto; color: var(--muted); font-size: 14px; padding-bottom: 10px; }
+.pf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+.pf-card { margin: 0; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 14px 30px -22px rgba(0,0,0,.5); display: flex; flex-direction: column; }
+.pf-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; cursor: zoom-in; }
+.pf-card figcaption { padding: 14px 16px 16px; font-size: 15px; line-height: 1.45; color: var(--ink); }
+.pf-card figcaption .stars { display: block; color: var(--gold); letter-spacing: 2px; font-size: 14px; margin-bottom: 4px; }
+.pf-card figcaption q { font-style: italic; }
+.pf-card figcaption cite { display: block; margin-top: 6px; font-style: normal; font-weight: 700; font-size: 14px; }
+.pf-card figcaption.plain { color: var(--muted); }
+.pf-more { margin-top: 20px; color: var(--ink); border-color: var(--ink); }
+.pf-empty { grid-column: 1 / -1; color: var(--muted); }
+.pf-box { position: fixed; inset: 0; z-index: 90; background: rgba(10,10,10,.92); display: grid; place-items: center; padding: 24px 16px; }
+.pf-box[hidden] { display: none; }
+.pf-box img { max-width: 100%; max-height: 78vh; border-radius: 6px; }
+.pf-box p { color: #ede6d3; max-width: 760px; text-align: center; font-size: 16px; margin: 12px 0 0; }
+.pf-box button { position: absolute; top: 12px; right: 16px; font-size: 38px; color: #fff; background: none; border: 0; cursor: pointer; }
+@media (max-width: 640px) { .pf-filters select { min-width: 0; width: 100%; } .pf-filters label { flex: 1 1 100%; } .pf-count { margin-left: 0; } }
+.pf-card img { object-position: center 28%; }
