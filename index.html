@@ -108,7 +108,7 @@
       </div>
       <div>
         <h3 style="color:var(--gold)">Have a coupon code?</h3>
-        <p>Codes from our mailers, door hangers and ads are honored when you book. Enter yours in the booking form, or mention it when you call or text.</p>
+        <p>Codes from our mailers, door hangers and ads are honored when you book. Add yours in the comments box when you book, or mention it when you call or text.</p>
         <p class="fine">Must present coupon at time of purchase. One coupon per job. Subject to <a href="terms.html">terms of service</a> and availability.</p>
         <a class="btn primary" href="#book" style="margin-top:8px">Book now</a>
       </div>
@@ -296,7 +296,7 @@
       try { if (code) sessionStorage.setItem('vi_code', code); else code = sessionStorage.getItem('vi_code') || ''; } catch (e) {}
       if (!code) return;
       var n = document.getElementById('code-note');
-      n.textContent = 'Your code ' + code + ' is saved. Enter it when you book, or mention it when you call or text.';
+      n.textContent = 'Your code ' + code + ' is saved. Add it in the comments box when you book, or mention it when you call or text.';
       n.style.display = 'block';
     })();
   </script>
