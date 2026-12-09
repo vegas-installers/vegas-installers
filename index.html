@@ -39,7 +39,7 @@
         </filter>
       </svg>
       <button class="garrow prev" type="button" aria-label="Previous photo">&#8249;</button>
-      <div class="slot side left"><img class="on" alt="" src="img/work5.jpg"><img alt=""></div>
+      <div class="slot side left"><img class="on" alt="" src="img/work6.jpg"><img alt=""></div>
       <div class="slot mid"><img class="on" alt="" src="img/work3.jpg"><img alt=""></div>
       <div class="slot side right"><img class="on" alt="" src="img/work4.jpg"><img alt=""></div>
       <button class="garrow next" type="button" aria-label="Next photo">&#8250;</button>
@@ -226,14 +226,13 @@
     })();
     // Hero gallery: arrows (or the side photos) step through the installs; the side photos are toned black and gold.
     (function () {
-      var photos = [
-        ['img/work3.jpg', 'TV mounted on a gray tile fireplace wall, wires hidden'],
-        ['img/work4.jpg', 'TV mounted on a stone wall in an outdoor kitchen'],
-        ['img/work2.jpg', 'TV on a black stone feature wall over a linear fireplace'],
-        ['img/hero.jpg', 'TV mounted between surround speakers, no wires showing'],
-        ['img/work1.jpg', 'TV mounted on a stone fireplace wall'],
-        ['img/work6.jpg', 'TV mounted on a living room wall, wires hidden'],
-        ['img/work5.jpg', 'TV mounted between surround speakers with a subwoofer below']
+      var photos = [   // [file, description, framing]
+        ['img/work3.jpg', 'TV mounted on a gray tile fireplace wall, wires hidden', 'center center'],
+        ['img/work4.jpg', 'TV mounted on a stone wall in an outdoor kitchen', 'center center'],
+        ['img/work2.jpg', 'TV on a black stone feature wall over a linear fireplace', 'center 32%'],
+        ['img/gal-reef.jpg', 'TV mounted level between two wall speakers, no wires showing', 'center center'],
+        ['img/work1.jpg', 'TV mounted on a stone fireplace wall', 'center center'],
+        ['img/work6.jpg', 'TV mounted on a living room wall, wires hidden', 'center center']
       ];
       var g = document.getElementById('gallery'); if (!g) return;
       var left = g.querySelector('.left'), mid = g.querySelector('.mid'), right = g.querySelector('.right');
@@ -243,6 +242,7 @@
         var cur = slot.querySelector('img.on'), nxt = cur.nextElementSibling || cur.previousElementSibling;
         if (cur.getAttribute('src') === photos[k][0]) return;
         nxt.alt = isMid ? photos[k][1] : '';
+        nxt.style.objectPosition = photos[k][2];
         var swap = function () { nxt.classList.add('on'); cur.classList.remove('on'); };
         nxt.onload = swap; nxt.src = photos[k][0];
         if (nxt.complete && nxt.naturalWidth) swap();
