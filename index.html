@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
   <script src="analytics.js?v=3" defer></script>
 </head>
 <body>
@@ -40,12 +40,12 @@
       </svg>
       <button class="garrow prev" type="button" aria-label="Previous photo">&#8249;</button>
       <div class="slot side left"><img class="on" alt="" src="img/work6.jpg"><img alt=""></div>
-      <div class="slot mid"><img class="on" alt="" src="img/work3.jpg"><img alt=""></div>
-      <div class="slot side right"><img class="on" alt="" src="img/work4.jpg"><img alt=""></div>
+      <div class="slot mid"><img class="on" alt="" src="img/gal-reef.jpg"><img alt=""><video class="live" src="img/reef-loop.mp4" poster="img/gal-reef.jpg" autoplay muted loop playsinline preload="auto" aria-label="Reef video playing on a mounted TV"></video></div>
+      <div class="slot side right"><img class="on" alt="" src="img/work3.jpg"><img alt=""></div>
       <button class="garrow next" type="button" aria-label="Next photo">&#8250;</button>
     </div>
     <div class="wrap copy">
-      <h1>Mount your TV. Hide the wires.<span class="tagline">Without breaking a sweat.</span></h1>
+      <h1>Mount your TV. Hide the wires.<span class="tagline">Leave the heavy lifting to us, without breaking a sweat.</span></h1>
       <p class="sub">Go ahead and make your life a whole lot more comfortable. TV mounting done right the first time: in the studs, level, at the right height, wires hidden, and we clean up before we go.</p>
 
       <div class="ctas">
@@ -256,10 +256,10 @@
     // Hero gallery: arrows (or the side photos) step through the installs; the side photos are toned black and gold.
     (function () {
       var photos = [   // [file, description, framing]
+        ['img/gal-reef.jpg', 'TV mounted level between two wall speakers, no wires showing', 'center center'],
         ['img/work3.jpg', 'TV mounted on a gray tile fireplace wall, wires hidden', 'center center'],
         ['img/work4.jpg', 'TV mounted on a stone wall in an outdoor kitchen', 'center center'],
         ['img/work2.jpg', 'TV on a black stone feature wall over a linear fireplace', 'center 32%'],
-        ['img/gal-reef.jpg', 'TV mounted level between two wall speakers, no wires showing', 'center center'],
         ['img/work1.jpg', 'TV mounted on a stone fireplace wall', 'center center'],
         ['img/work6.jpg', 'TV mounted on a living room wall, wires hidden', 'center center']
       ];
@@ -281,7 +281,11 @@
         setSlot(mid, i, true);
         setSlot(right, (i + 1) % n, false);
       }
-      function go(d) { i = (i + d + n) % n; show(); }
+      var live = g.querySelector('video.live');
+      function go(d) {
+        if (live) { var v = live; live = null; v.classList.add('gone'); setTimeout(function () { v.pause(); v.remove(); }, 300); }
+        i = (i + d + n) % n; show();
+      }
       g.querySelector('.prev').addEventListener('click', function () { go(-1); });
       g.querySelector('.next').addEventListener('click', function () { go(1); });
       left.addEventListener('click', function () { go(-1); });

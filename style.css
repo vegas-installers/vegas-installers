@@ -193,3 +193,7 @@ section[id] { scroll-margin-top: 72px; }
 .rv.google { border-left-color: #4285f4; } .rv.facebook { border-left-color: #1877f2; } .rv.thumbtack { border-left-color: #009fd9; }
 .rv.soon { opacity: .6; pointer-events: none; }
 .review-page .small { font-size: 15px; color: var(--muted); }
+
+.hero .strip video.live { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; transition: opacity .25s ease-in-out; }
+.hero .strip video.live.gone { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .hero .strip video.live { display: none; } }
