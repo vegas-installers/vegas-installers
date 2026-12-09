@@ -3,8 +3,8 @@
   var root = document.getElementById('portfolio');
   if (!root || !window.VI_WORK) return;
   var limit = +root.dataset.limit || 0, showAll = !limit;
-  var grid = root.querySelector('.pf-grid'), more = root.querySelector('.pf-more'), count = root.querySelector('.pf-count');
-  var sel = { wires: root.querySelector('[name=wires]'), where: root.querySelector('[name=where]'), wall: root.querySelector('[name=wall]') };
+  var grid = root.querySelector('.pf-grid'), more = root.querySelector('.pf-more');
+  var sel = { wires: root.querySelector('[name=wires]'), where: root.querySelector('[name=where]'), tv: root.querySelector('[name=tv]'), wall: root.querySelector('[name=wall]') };
 
   function card(j) {
     var f = document.createElement('figure');
@@ -31,17 +31,23 @@
     var list = VI_WORK.filter(function (j) {
       return (sel.wires.value === 'all' || j.wires === sel.wires.value) &&
              (sel.where.value === 'all' || j.where === sel.where.value) &&
+             (sel.tv.value === 'all' || j.tv === sel.tv.value) &&
              (sel.wall.value === 'all' || j.wall === sel.wall.value);
     });
     grid.innerHTML = '';
     var shown = showAll ? list : list.slice(0, limit);
     shown.forEach(function (j) { grid.appendChild(card(j)); });
     if (!list.length) grid.innerHTML = '<p class="pf-empty">More photos of this kind are on the way. Call or text and we\'ll show you examples.</p>';
-    count.textContent = list.length + (list.length === 1 ? ' job' : ' jobs');
     more.hidden = showAll || list.length <= limit;
   }
 
-  Object.keys(sel).forEach(function (k) { sel[k].addEventListener('change', render); });
+  // A filter choice appears only once at least one job carries it.
+  Object.keys(sel).forEach(function (k) {
+    Array.prototype.slice.call(sel[k].options).forEach(function (o) {
+      if (o.value !== 'all' && !VI_WORK.some(function (j) { return j[k] === o.value; })) sel[k].removeChild(o);
+    });
+    sel[k].addEventListener('change', render);
+  });
   more.addEventListener('click', function () { showAll = true; render(); });
 
   var box = document.createElement('div');

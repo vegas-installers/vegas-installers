@@ -50,5 +50,6 @@ const VI_ANALYTICS = {
     if (href.indexOf('tel:') === 0) lead('call');
     else if (href.indexOf('sms:') === 0) lead('text');
     else if (/#book$/.test(href)) lead('book');
+    else if (a.id === 'hero-cta' && window.gtag) gtag('event', 'check_pricing', { coupon: code || undefined });
   });
 })();
