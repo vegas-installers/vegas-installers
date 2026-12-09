@@ -82,13 +82,13 @@ window.VI_WORK = [
   "tv": "frame"
  },
  {
-  "img": "img/work/steel-surround.jpg",
-  "alt": "TV over a steel fireplace surround",
+  "img": "img/work/brick-hearth.jpg",
+  "alt": "TV and soundbar over a brick hearth",
   "wires": "none",
   "where": "fireplace",
-  "wall": "drywall",
-  "review": "Spencer came and mounted a 75 inch Sony above my fireplace and did a phenomenal job. He gave me several options and I was pleased the way it turned out.",
-  "name": "E. L.",
+  "wall": "stone",
+  "review": "Spencer, along with his apprentice Dean, worked cleanly and efficiently. Spencer broke down each detail of how they would attach the 55\" TV and soundbar above the fireplace. They hooked up all the wiring (and concealed it), re-programed the remote, explaining what they were doing along the way. VERY clean and respectful, prompt, thorough. Just a perfect job at a very reasonable price!! When they were done with the job they cleaned up and demonstrated the new installation and reviewed the changes on the remote. In this age of contractors that don't even show up...it was truly a breath of fresh air!!!",
+  "name": "Dan S.",
   "tv": "standard"
  },
  {
@@ -99,26 +99,6 @@ window.VI_WORK = [
   "wall": "drywall",
   "review": "Spencer what a great guy. Got my mom's new 50\" flat-screen mounted over the fireplace and hid all the wiring in a neat fashion and cleaned up after the job was done. He's our go to tech guy…",
   "name": "Christina S.",
-  "tv": "standard"
- },
- {
-  "img": "img/work/wainscot-room.jpg",
-  "alt": "TV on a wainscot wall",
-  "wires": "none",
-  "where": "living",
-  "wall": "drywall",
-  "review": "Tech Sonoma did a wonderful job mounting our TV - experience from start to finish was great. They were responsive and took Venmo, which was really convenient! Highly recommend.",
-  "name": "Theresa S.",
-  "tv": "standard"
- },
- {
-  "img": "img/work/brick-hearth.jpg",
-  "alt": "TV and soundbar over a brick hearth",
-  "wires": "none",
-  "where": "fireplace",
-  "wall": "stone",
-  "review": "Spencer, along with his apprentice Dean, worked cleanly and efficiently. Spencer broke down each detail of how they would attach the 55\" TV and soundbar above the fireplace. They hooked up all the wiring (and concealed it), re-programed the remote, explaining what they were doing along the way. VERY clean and respectful, prompt, thorough. Just a perfect job at a very reasonable price!! When they were done with the job they cleaned up and demonstrated the new installation and reviewed the changes on the remote. In this age of contractors that don't even show up...it was truly a breath of fresh air!!!",
-  "name": "Dan S.",
   "tv": "standard"
  }
 ];

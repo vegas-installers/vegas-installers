@@ -227,3 +227,4 @@ section[id] { scroll-margin-top: 72px; }
 .rv-sources .stars { color: var(--gold); letter-spacing: 2px; }
 .rv-sources span { font-weight: 600; }
 .rv-sources i { font-style: normal; font-size: 14px; color: var(--muted); }
+.pf-more[hidden] { display: none; }
