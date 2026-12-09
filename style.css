@@ -221,3 +221,10 @@ section[id] { scroll-margin-top: 72px; }
 .pf-box button { position: absolute; top: 12px; right: 16px; font-size: 38px; color: #fff; background: none; border: 0; cursor: pointer; }
 @media (max-width: 640px) { .pf-filters select { min-width: 0; width: 100%; } .pf-filters label { flex: 1 1 100%; } .pf-count { margin-left: 0; } }
 .pf-card img { object-position: center 28%; }
+
+.rv-sources { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0 6px; }
+.rv-sources > * { display: grid; gap: 2px; padding: 18px 20px; background: #fff; border-radius: 10px; border-top: 4px solid var(--gold); text-decoration: none; color: var(--ink); box-shadow: 0 12px 28px -20px rgba(0,0,0,.45); }
+.rv-sources b { font-family: var(--display); font-size: 44px; line-height: 1; }
+.rv-sources .stars { color: var(--gold); letter-spacing: 2px; }
+.rv-sources span { font-weight: 600; }
+.rv-sources i { font-style: normal; font-size: 14px; color: var(--muted); }

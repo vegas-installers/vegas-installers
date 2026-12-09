@@ -16,7 +16,7 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "stone",
-  "review": "Spencer was extremely knowledgeable and thoughtful to ensure our system both looked and felt seamless above our awkwardly big fireplace…",
+  "review": "Spencer was extremely knowledgeable and thoughtful to ensure our system both looked and felt seamless above our awkwardly big fireplace. There were quite a few elements we hadn't thought through yet, like specifics in placement, wiring, and accommodation for a potential build-out of the system. He was super helpful in prompting these considerations and talking through them with us. Would definitely recommend!",
   "name": "Heather M."
  },
  {
@@ -34,7 +34,7 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "stone",
-  "review": "…Spencer's service was nothing short of excellent. His approach combined efficiency with a keen eye for detail… The wire concealment was done meticulously, ensuring a clean and uncluttered look…",
+  "review": "I recently worked with Spencer from Tech Sonoma for mounting my Samsung Frame TV (65\"). Spencer's service was nothing short of excellent. His approach combined efficiency with a keen eye for detail, making the entire process seamless and impressive. Spencer's expertise with the Samsung Frame TV was evident, as he handled the installation with great care and precision. The wire concealment was done meticulously, ensuring a clean and uncluttered look that complemented my office.",
   "name": "William S."
  },
  {
@@ -61,7 +61,7 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "drywall",
-  "review": "This is exactly what my dream tech experience looked like in my head. Knowledgeable help and polished service that totally went above and beyond for an extremely reasonable price! … I'll always go through Spencer for any tech/mounting/computer stuff from here on out. Sold for life.",
+  "review": "This is exactly what my dream tech experience looked like in my head. Knowledgeable help and polished service that totally went above and beyond for an extremely reasonable price! I wish I had more cash to tip, but I'll always go through Spencer for any tech/mounting/computer stuff from here on out. Sold for life.",
   "name": "Elizabeth S."
  },
  {
@@ -70,7 +70,7 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "stone",
-  "review": "Spencer was a consummate professional and was extremely meticulous, from measuring and leveling everything to the millimeter to cleaning up after his work. He seems to have a lot of experience working with all sorts of layouts and equipment and made us aware of various potential issues and offered work-arounds specific to our unique wall structure. We could NOT recommend Tech Sonoma and Spencer enough and have already booked Spencer for another project…",
+  "review": "Spencer was a consummate professional and was extremely meticulous, from measuring and leveling everything to the millimeter to cleaning up after his work. He seems to have a lot of experience working with all sorts of layouts and equipment and made us aware of various potential issues and offered work-arounds specific to our unique wall structure. We could NOT recommend Tech Sonoma and Spencer enough and have already booked Spencer for another project and absolutely will work with him after that, especially with tech-related installs.",
   "name": "Nick T."
  },
  {
@@ -79,8 +79,8 @@ window.VI_WORK = [
   "wires": "cord",
   "where": "living",
   "wall": "drywall",
-  "review": null,
-  "name": null
+  "review": "What can I say about Spencer other than his work is meticulous and beyond outstanding. It was on time, had all the tools he needed, and his work is spot on. I Recommend him to anybody who is detail oriented. His work is super clean and he's just an all-around great person. Thank you Spencer for your incredible work, knowledge and spot on project. I couldn't be happier! 👏🏼😊 and if there were 10 stars I will give it.",
+  "name": "Jazmin G."
  },
  {
   "img": "img/work/tile-column-clock.jpg",
@@ -115,7 +115,7 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "stone",
-  "review": "Spencer is the best! … extendable & vertically mobile TV wall mount above our fireplace… Quality work at a value price… returned the following day to repair an incorrect adjustment…",
+  "review": "Spencer is the best! He did our extendable & vertically mobile TV wall mount above our fireplace. Quality work at a value price. He's efficient, thorough and responsive. For example, he returned the following day to repair an incorrect adjustment that I made to the mobile mechanism. He patiently explained what I had done wrong—without any condescension—and fixed the problem. We would hire Spencer again in a heartbeat!",
   "name": "Dawn S."
  },
  {
@@ -142,8 +142,8 @@ window.VI_WORK = [
   "wires": "cord",
   "where": "living",
   "wall": "drywall",
-  "review": null,
-  "name": null
+  "review": "Tech Sonoma came and fixed cabling problems on two big heavy wall-mounted TVs. Easy and good communication. When I called they were able to fit me in the same week. Arrived on time and completed…",
+  "name": "Michael H."
  },
  {
   "img": "img/work/media-wall.jpg",
@@ -160,7 +160,7 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "drywall",
-  "review": "…The mount we purchased from Best Buy was not right. He had a mount. It was installed & everything is great. We also discussed getting assistance with a WiFi booster. All problems done with one guy! Fantastic!",
+  "review": "We hired TechSonoma to install & mount our TV. He did an excellent job. The mount we purchased from Best Buy was not right. He had a mount. It was installed & everything is great. We also discussed getting assistance with a WiFi booster. All problems done with one guy! Fantastic!",
   "name": "Rory D."
  },
  {
@@ -178,8 +178,8 @@ window.VI_WORK = [
   "wires": "none",
   "where": "living",
   "wall": "drywall",
-  "review": null,
-  "name": null
+  "review": "Tech Sonoma did a wonderful job mounting our TV - experience from start to finish was great. They were responsive and took Venmo, which was really convenient! Highly recommend.",
+  "name": "Theresa S."
  },
  {
   "img": "img/work/fireplace-column.jpg",
@@ -187,8 +187,8 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "drywall",
-  "review": null,
-  "name": null
+  "review": "Spencer what a great guy. Got my mom's new 50\" flat-screen mounted over the fireplace and hid all the wiring in a neat fashion and cleaned up after the job was done. He's our go to tech guy…",
+  "name": "Christina S."
  },
  {
   "img": "img/work/stacked-stone.jpg",
@@ -196,7 +196,7 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "stone",
-  "review": "Spencer, along with his apprentice Dean, worked cleanly and efficiently. Spencer broke down each detail of how they would attach the 55\" TV and soundbar above the fireplace. They hooked up all the wiring (and concealed it), re-programed the remote, explaining what they were doing along the way. VERY clean and respectful, prompt, thorough. Just a perfect job at a very reasonable price!! … In this age of contractors that don't even show up...it was truly a breath of fresh air!!!",
+  "review": "Spencer, along with his apprentice Dean, worked cleanly and efficiently. Spencer broke down each detail of how they would attach the 55\" TV and soundbar above the fireplace. They hooked up all the wiring (and concealed it), re-programed the remote, explaining what they were doing along the way. VERY clean and respectful, prompt, thorough. Just a perfect job at a very reasonable price!! When they were done with the job they cleaned up and demonstrated the new installation and reviewed the changes on the remote. In this age of contractors that don't even show up...it was truly a breath of fresh air!!!",
   "name": "Dan S."
  },
  {
@@ -205,8 +205,8 @@ window.VI_WORK = [
   "wires": "cord",
   "where": "living",
   "wall": "drywall",
-  "review": null,
-  "name": null
+  "review": "Incredibly professional, punctual, extremely reasonable and knowledgeable and super nice guy. My husband and I are so grateful we found Spence on such short notice to install our beast of a tv into our recessed wall cabinet. He was kind enough to install and replace the tv from our bedroom with the one we replaced downstairs in the family room even though it was late NYE. Will absolutely call him again for any tv tech installs and refer to friends and family.",
+  "name": "Maira E."
  },
  {
   "img": "img/work/corner-mount.jpg",
@@ -214,8 +214,8 @@ window.VI_WORK = [
   "wires": "none",
   "where": "living",
   "wall": "drywall",
-  "review": null,
-  "name": null
+  "review": "Wow what a find. I had been experiencing difficulty finding a top rated company that would mount my TV and soundbar to the wall. Spencer from Tech Sonoma was the best. His communication prior to the appointment was greatly appreciated. He let me know what to expect and the services available. He arrived on time, took time to assess the walls of my vintage 1929 home to determine the correct way to mount the TV. His work was impeccable and it looks great. I couldn't be happier and have already recommended to friends.",
+  "name": "Andria S."
  },
  {
   "img": "img/work/painted-brick.jpg",
@@ -223,8 +223,8 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "stone",
-  "review": null,
-  "name": null
+  "review": "Excellent experience - I highly recommend them. They mounted and set up a 65 inch TV over my fireplace. When I get the second tv for the bedroom I'm going to hire them again for wall mounting…",
+  "name": "Graham T."
  },
  {
   "img": "img/work/tile-soundbar.jpg",
@@ -232,8 +232,8 @@ window.VI_WORK = [
   "wires": "none",
   "where": "fireplace",
   "wall": "stone",
-  "review": null,
-  "name": null
+  "review": "Spencer came and mounted a 75 inch Sony above my fireplace and did a phenomenal job. He gave me several options and I was pleased the way it turned out.",
+  "name": "E. L."
  },
  {
   "img": "img/work/brick-hearth.jpg",
