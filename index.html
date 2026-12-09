@@ -19,10 +19,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="style.css?v=18">
   <script src="work-data.js?v=5"></script>
   <script src="portfolio.js?v=3" defer></script>
-  <script src="analytics.js?v=4" defer></script>
+  <script src="analytics.js?v=5" defer></script>
 </head>
 <body>
   <header class="top">
@@ -62,7 +62,7 @@
       <p class="sub">Go ahead and make your life a whole lot more comfortable. TV mounting done right the first time: in the studs, level, at the right height, wires hidden, and we clean up before we go.</p>
 
       <div class="ctas">
-        <a class="btn primary" id="hero-cta" href="#prices">Check pricing &amp; availability</a>
+        <a class="btn primary" id="hero-cta" href="#book">Check pricing &amp; availability</a>
       </div>
       <p class="trustline"><span class="stars">★★★★★</span> 5.0 from 170+ reviews <i>·</i> Guaranteed workmanship <i>·</i> Call for same&#8209;day appointments</p>
       <p class="note">Serving the Las Vegas Valley.</p>
@@ -199,15 +199,11 @@
       <h2>Book now</h2>
       <p>Answer a few quick questions and see your price before you book.</p>
       <div class="box">
-        <div id="zenbooker-embed"></div>
-        <div class="fallback">
-          <h3>Online booking opens soon</h3>
-          <p>Until then, call or text to check availability and we'll set a time with you.</p>
-          <div class="ctas">
-            <a class="btn primary" href="sms:+17254258324">Text 725-425-8324</a>
-            <a class="btn ghost" href="tel:+17254258324" style="color:var(--ink);border-color:var(--ink)">Call</a>
-          </div>
-        </div>
+        <!-- Zenbooker booking form: the TV Mounting service (inline embed, resizes itself) -->
+        <link href="https://cdn.zenbooker.com/widget/latest/zenbooker.css" rel="stylesheet">
+        <script src="https://cdn.zenbooker.com/widget/latest/zenbooker.js"></script>
+        <div id="zenbooker-embed" class="zen-wrapper"><div class="zenbooker-inline-widget-autoresize" data-url="https://widget.zenbooker.com/book/1796804507290x251219254490816520?embed=true&amp;preselected-service=1796840633213x638935868072247800&amp;inline-embed=true" style="min-width: 320px; border: 0; vertical-align: bottom;"></div></div>
+        <p class="book-alt">Prefer to talk? Call or text <a href="tel:+17254258324">725-425-8324</a>.</p>
       </div>
     </div>
   </section>
