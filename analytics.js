@@ -43,6 +43,21 @@ const VI_ANALYTICS = {
     if (window.gtag) gtag('event', 'generate_lead', { method: method, coupon: code || undefined });
     if (window.fbq) fbq('track', 'Contact', { method: method, coupon: code || undefined });
   }
+  // Bookings made in the embedded Zenbooker form (Zenbooker.js widget events): started, time chosen, completed.
+  // A completed booking is the conversion: it carries the total and any coupon code.
+  function ev(name, p) { if (window.gtag) gtag('event', name, p); }
+  var tries = 0;
+  (function hook() {
+    if (!window.Zenbooker || typeof Zenbooker.on !== 'function') { if (tries++ < 40) setTimeout(hook, 500); return; }
+    Zenbooker.on('service_area_check', function (e) { ev('booking_started', { in_service_area: !!e.within_service_area, coupon: code || undefined }); });
+    Zenbooker.on('timeslot_selected', function () { ev('booking_time_selected', { coupon: code || undefined }); });
+    Zenbooker.on('submission', function (e) {
+      var total = Number(e.booking_total) || 0;
+      ev('booking_completed', { value: total, currency: 'USD', service: e.service_name, booking_flow: e.booking_flow, coupon: e.coupon_code || code || undefined });
+      if (window.fbq) fbq('track', 'Schedule', { value: total, currency: 'USD', content_name: e.service_name, coupon: e.coupon_code || code || undefined });
+    });
+  })();
+
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a');
     if (!a) return;

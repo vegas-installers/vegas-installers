@@ -19,10 +19,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="stylesheet" href="style.css?v=22">
   <script src="work-data.js?v=5"></script>
   <script src="portfolio.js?v=3" defer></script>
-  <script src="analytics.js?v=5" defer></script>
+  <script src="analytics.js?v=6" defer></script>
 </head>
 <body>
   <a class="drivebar" id="drivebar" href="community.html#toy-drive">Toy drive: we're collecting new toys for children in foster care through December 14. <u>How to give</u></a>
@@ -206,7 +206,31 @@
         <!-- Zenbooker booking form: the TV Mounting service (inline embed, resizes itself) -->
         <link href="https://cdn.zenbooker.com/widget/latest/zenbooker.css" rel="stylesheet">
         <script src="https://cdn.zenbooker.com/widget/latest/zenbooker.js"></script>
-        <div id="zenbooker-embed" class="zen-wrapper"><div class="zenbooker-inline-widget-autoresize" data-url="https://widget.zenbooker.com/book/1796804507290x251219254490816520?embed=true&amp;preselected-service=1796840633213x638935868072247800&amp;inline-embed=true" style="min-width: 320px; border: 0; vertical-align: bottom;"></div></div>
+        <p class="book-offer" id="book-offer" hidden></p>
+        <div id="zenbooker-embed" class="zen-wrapper"></div>
+        <script>
+          // The booking form. Visitors who arrive with a coupon code from a mailer, door hanger or ad
+          // (vegasinstallers.com/?code=XXXX) get the $99 special's form until the offer ends.
+          (function () {
+            var REGULAR = '1796840633213x638935868072247800', SPECIAL = '1796889973656x328689649427476800';
+            var code = '';
+            try { code = new URLSearchParams(location.search).get('code') || sessionStorage.getItem('vi_code') || ''; } catch (e) {}
+            code = code.toUpperCase().replace(/[^A-Z0-9]/g, '');
+            var special = /^((MAIL|HANG|APT|GEO|SPIN)\d+|NEXT|FBLOCAL)$/.test(code) && new Date() < new Date('2027-01-16T00:00:00-08:00');
+            window.VI_SPECIAL = special;
+            var w = document.createElement('div');
+            w.className = 'zenbooker-inline-widget-autoresize';
+            w.setAttribute('data-url', 'https://widget.zenbooker.com/book/1796804507290x251219254490816520?embed=true&preselected-service=' + (special ? SPECIAL : REGULAR) + '&inline-embed=true');
+            w.style.cssText = 'min-width: 320px; border: 0; vertical-align: bottom;';
+            document.getElementById('zenbooker-embed').appendChild(w);
+            if (special) {
+              var o = document.getElementById('book-offer');
+              o.textContent = 'Coupon ' + code + ': any size TV mounted for $99. Enter your code when the form asks for it. One coupon per job. Good through January 15, 2027.';
+              o.hidden = false;
+            }
+          })();
+        </script>
+        <noscript><p><a href="https://widget.zenbooker.com/book/vegasinstallers?preselected-service=1796840633213x638935868072247800">Open the booking form</a></p></noscript>
         <p class="book-alt">Prefer to talk? Call or text <a href="tel:+17254258324">725-425-8324</a>.</p>
       </div>
     </div>
@@ -303,7 +327,11 @@
       try { if (code) sessionStorage.setItem('vi_code', code); else code = sessionStorage.getItem('vi_code') || ''; } catch (e) {}
       if (!code) return;
       var n = document.getElementById('code-note');
-      n.textContent = 'Your code ' + code + ' is saved. Add it in the comments box when you book, or mention it when you call or text.';
+      n.textContent = window.VI_SPECIAL
+        ? 'Your code ' + code + ' is good for our $99 special: any size TV mounted. Use the booking form below.'
+        : /^(TOY25|SECONDTV|SECONDTV65)$/.test(code)
+          ? 'Your code ' + code + ' is saved. Enter it under "Apply coupon" on the last step of the booking form.'
+          : 'Your code ' + code + ' is saved. Add it in the comments box when you book, or mention it when you call or text.';
       n.style.display = 'block';
     })();
   </script>
