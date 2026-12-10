@@ -218,7 +218,7 @@
             var code = '';
             try { code = new URLSearchParams(location.search).get('code') || sessionStorage.getItem('vi_code') || ''; } catch (e) {}
             code = code.toUpperCase().replace(/[^A-Z0-9]/g, '');
-            var special = /^((MAIL|HANG|APT|GEO|SPIN|TOSS)\d+|NEXT|FBLOCAL|GSEARCH|GDISPLAY|BING|LSA)$/.test(code) && new Date() < new Date('2027-01-16T00:00:00-08:00');
+            var special = /^((MAIL|HANG|APT|GEO|SPIN|TOSS|ANGI|AUDIO|ROKU|DMV|CART)\d+|NEXT|FBLOCAL|GSEARCH|GDISPLAY|BING|LSA)$/.test(code) && new Date() < new Date('2027-01-16T00:00:00-08:00');
             window.VI_SPECIAL = special;
             var w = document.createElement('div');
             w.className = 'zenbooker-inline-widget-autoresize';
