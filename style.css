@@ -243,3 +243,6 @@ section[id] { scroll-margin-top: 72px; }
 .revfab span { color: var(--gold); margin-right: 6px; }
 .revfab:hover { background: var(--gold); color: #17130a; } .revfab:hover span { color: #17130a; }
 @media (max-width: 720px) { .revfab { bottom: 76px; right: 10px; padding: 8px 12px; font-size: 13px; } }
+
+#book .book-offer { margin: 8px 8px 12px; padding: 10px 14px; border-left: 4px solid var(--gold); background: #faf3df; font-weight: 600; }
+#book .book-offer[hidden] { display: none; }
