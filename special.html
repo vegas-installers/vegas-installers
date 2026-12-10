@@ -110,7 +110,7 @@
             var SPECIAL = '1796894683896x233615387770265920', code = '';
             try { code = new URLSearchParams(location.search).get('code') || sessionStorage.getItem('vi_code') || ''; } catch (e) {}
             code = code.toUpperCase().replace(/[^A-Z0-9]/g, '');
-            if (/^((MAIL|HANG|APT|GEO|SPIN|TOSS)\d+|NEXT|FBLOCAL|GSEARCH|GDISPLAY|BING|LSA)$/.test(code))
+            if (/^((MAIL|HANG|APT|GEO|SPIN|TOSS|ANGI|AUDIO|ROKU|DMV|CART)\d+|NEXT|FBLOCAL|GSEARCH|GDISPLAY|BING|LSA)$/.test(code))
               document.getElementById('coupon-line').textContent = 'Coupon ' + code + ' applied: any size TV mounted for $99.';
             var w = document.createElement('div');
             w.className = 'zenbooker-inline-widget-autoresize';
