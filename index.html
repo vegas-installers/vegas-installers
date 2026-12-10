@@ -194,6 +194,8 @@
       <details><summary>How do I pay?</summary><p>Payment is collected after the job is done: cash, credit card, Apple Pay, PayPal, Venmo or Cash App.</p></details>
       <details><summary>What training do you have?</summary><p>Our founder is CompTIA A+ certified and has completed hundreds of hours of corporate training on low voltage electrical systems, tens of thousands of hours of on-the-job experience, technical school for IT and computer networks, and decades of study across the tech industry. Every technician works under him, to the same checklist.</p></details>
       <details><summary>Who do you work with?</summary><p>Homeowners, renters and businesses across the Las Vegas Valley.</p></details>
+      <details><summary>Can you mount more than one TV?</summary><p>Yes. Book the first TV online and tick "I have more than one TV to mount", or call us, and we'll confirm the details with you.</p></details>
+      <details><summary>Are you hiring installers?</summary><p>Yes. We're adding experienced, reliable TV installers across the Las Vegas Valley. <a href="https://forms.gle/3xmcSxx4C8gq839q8">Apply here</a>; it takes a few minutes.</p></details>
       <details><summary>Are you a licensed contractor?</summary><p>For the record, Vegas Installers is not a state licensed contractor.</p></details>
     </div>
   </section>
@@ -201,7 +203,7 @@
   <section class="dark" id="book">
     <div class="wrap">
       <h2>Book now</h2>
-      <p>Answer a few quick questions and see your price before you book.</p>
+      <p>A few quick taps, then pick your time. Your price shows the whole way.</p>
       <div class="box">
         <!-- Zenbooker booking form: the TV Mounting service (inline embed, resizes itself) -->
         <link href="https://cdn.zenbooker.com/widget/latest/zenbooker.css" rel="stylesheet">
@@ -212,7 +214,7 @@
           // The booking form. Visitors who arrive with a coupon code from a mailer, door hanger or ad
           // (vegasinstallers.com/?code=XXXX) get the $99 special's form until the offer ends.
           (function () {
-            var REGULAR = '1796840633213x638935868072247800', SPECIAL = '1796889973656x328689649427476800';
+            var REGULAR = '1796894422173x204925182271589200', SPECIAL = '1796894683896x233615387770265920';
             var code = '';
             try { code = new URLSearchParams(location.search).get('code') || sessionStorage.getItem('vi_code') || ''; } catch (e) {}
             code = code.toUpperCase().replace(/[^A-Z0-9]/g, '');
@@ -225,12 +227,12 @@
             document.getElementById('zenbooker-embed').appendChild(w);
             if (special) {
               var o = document.getElementById('book-offer');
-              o.textContent = 'Coupon ' + code + ': any size TV mounted for $99. Enter your code when the form asks for it. One coupon per job. Good through January 15, 2027.';
+              o.textContent = 'Coupon ' + code + ': any size TV mounted for $99. One coupon per job. Good through January 15, 2027.';
               o.hidden = false;
             }
           })();
         </script>
-        <noscript><p><a href="https://widget.zenbooker.com/book/vegasinstallers?preselected-service=1796840633213x638935868072247800">Open the booking form</a></p></noscript>
+        <noscript><p><a href="https://widget.zenbooker.com/book/vegasinstallers?preselected-service=1796894422173x204925182271589200">Open the booking form</a></p></noscript>
         <p class="book-alt">Prefer to talk? Call or text <a href="tel:+17254258324">725-425-8324</a>.</p>
       </div>
     </div>
@@ -329,7 +331,7 @@
       var n = document.getElementById('code-note');
       n.textContent = window.VI_SPECIAL
         ? 'Your code ' + code + ' is good for our $99 special: any size TV mounted. Use the booking form below.'
-        : /^(TOY25|SECONDTV|SECONDTV65)$/.test(code)
+        : code === 'TOY25'
           ? 'Your code ' + code + ' is saved. Enter it under "Apply coupon" on the last step of the booking form.'
           : 'Your code ' + code + ' is saved. Add it in the comments box when you book, or mention it when you call or text.';
       n.style.display = 'block';
