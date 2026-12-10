@@ -9,8 +9,13 @@ const VI_ANALYTICS = {
 };
 
 (function () {
+  // A coupon code in the link (?code=XXXX) is remembered from whichever page the visitor lands on: ads can link to any page.
   var code = '';
-  try { code = sessionStorage.getItem('vi_code') || ''; } catch (e) {}
+  try {
+    var linked = (new URLSearchParams(location.search).get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (linked) sessionStorage.setItem('vi_code', linked);
+    code = sessionStorage.getItem('vi_code') || '';
+  } catch (e) {}
 
   if (VI_ANALYTICS.ga4) {
     var g = document.createElement('script');
